@@ -229,7 +229,7 @@
 
 <main>
   <section id="focus" style="margin-top:0">
-    <p class="focus-hint">免费、限免、折扣、赠额、补贴，凡是能白拿或少花钱的都在这。按到期时间排，过期自动沉底；底部导航可直达各版块。<b>价格表 3 天一核，最近核对 2026-11-26。</b></p>
+    <p class="focus-hint">免费、限免、折扣、赠额、补贴，凡是能白拿或少花钱的都在这。按到期时间排，过期自动沉底；底部导航可直达各版块。<b>价格表 3 天一核，最近核对 2026-11-29。</b></p>
     <div class="grid" id="grid"></div>
   </section>
 
@@ -283,7 +283,7 @@
 <footer>
   数据来源：各厂商官方定价页、OpenRouter 模型渠道报价、七牛云 11/5 八入口横评 ·
   价格随时可能变动，下单前以厂商官网与渠道当期报价为准 · 涨跌标注以上一期价格为基准 ·
-  DeepSeek / xAI 等标注为闲时或短上下文标准价 · 渠道比价为 2026-11-26 公开报价快照，人民币按 1:7 折算，不代表该渠道全部模型 · 本期为第 29 期观察同步（价格表 3 天一核，焦点每日更新） · 上方优惠卡片墙收录本期全部免费 / 限免 / 折扣 / 赠额 / 补贴，按到期日自动倒计时、窗口过期自动沉底；  重复的「活动动态」清单已合并移除，常态档与失效提醒并入渠道比价口径说明
+  DeepSeek / xAI 等标注为闲时或短上下文标准价 · 渠道比价为 2026-11-29 公开报价快照，人民币按 1:7 折算，不代表该渠道全部模型 · 本期为第 30 期观察同步（价格表 3 天一核，焦点每日更新） · 上方优惠卡片墙收录本期全部免费 / 限免 / 折扣 / 赠额 / 补贴，按到期日自动倒计时、窗口过期自动沉底；  重复的「活动动态」清单已合并移除，常态档与失效提醒并入渠道比价口径说明
 </footer>
 
 <script>
@@ -292,14 +292,91 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-11-28",
-  priceUpdatedAt: "2026-11-26",
+  updatedAt: "2026-11-29",
+  priceUpdatedAt: "2026-11-29",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
      tone 配色：free 绿 / discount 橙 / launch 蓝 / cut 紫 / steady 灰。
      deadline 留空 = 常态；填日期 = 自动倒计时、按紧迫度排序、过期置灰沉底。
      选卡纪律：本期所有「免费 / 限免 / 折扣 / 赠额 / 补贴」都上焦点；长期常态档与已失效提醒并入渠道比价下方的口径说明。 */
   focusItems: [
+ {
+  "tag": "匿名模型限免",
+  "tone": "free",
+  "big": "免费",
+  "p": "Qoder / Qoder CN",
+  "m": "HungerG 匿名模型",
+  "in": "—",
+  "out": "—",
+  "deadline": "2026-11-30",
+  "url": "https://qoder.com/",
+  "desc": "Qoder 双站匿名模型 HungerG 限免到 11/30 24:00（新加坡时间）：客户端内调用不扣 Credits、零余额账号也能用，思考强度调到「最大」同样 0 扣费；另有「经济」档位长期 0.0x。本期结束恢复按届时公示的计费系数计费。",
+  "risk": "只在 Qoder 客户端内生效、接不了自己的 API；团队版 / 企业版账号模型选择器里根本不显示；单账号有每日合理使用上限；国际站（美元）与国内站（人民币）账号独立不通用。"
+ },
+ {
+  "tag": "团队补贴",
+  "tone": "discount",
+  "big": "额度×2",
+  "p": "OpenAI",
+  "m": "ChatGPT Business 席位周额度翻倍",
+  "in": "—",
+  "out": "—",
+  "deadline": "2026-11-30",
+  "url": "https://openai.com/chatgpt/pricing/",
+  "desc": "11/23–11/30 新建的 ChatGPT Business 工作区，合格 Standard / Premium 席位的每周用量翻倍、一直用到 12/31（官方 pricing 页确认）；$25/席/月、年付折 $20/席。这是 OpenAI 官方黑五唯一一场优惠——订阅全线没降价，只有用量赠送。",
+  "risk": "只补周用量不降价，12/31 后回常态；必须 11/30 前建好工作区；订阅额度 ≠ API 额度，拿订阅反代 API 会被封号。"
+ },
+ {
+  "tag": "新客资源包",
+  "tone": "discount",
+  "big": "5折包",
+  "p": "火山方舟",
+  "m": "新客 5 折资源包 + 每日闪购",
+  "in": "—",
+  "out": "—",
+  "deadline": "2026-12-31",
+  "url": "https://www.volcengine.com/activity/",
+  "desc": "实名新客专享：¥100 资源包（值 ¥200）/ ¥150（值 ¥300）5 折购、1 个月有效，覆盖豆包 2.0 / 图片 5.5 / DeepSeek-V4.1-Flash；另有每日限量闪购 ¥40（值 ¥80），约 880 万豆包 2.1 token 或 6000 万 DeepSeek-V4.1-flash token。活动到 12/31。",
+  "risk": "每人限 1 份、不含 Seedance 视频模型；资源包口径 ≠ 按量单价，别直接横比；1 个月有效期内要用完，过期作废。"
+ },
+ {
+  "tag": "编码工具",
+  "tone": "discount",
+  "big": "-30%",
+  "p": "GitHub",
+  "m": "Copilot Fusion 模型成本 7 折",
+  "in": "—",
+  "out": "—",
+  "deadline": "2026-11-30",
+  "url": "https://github.com/features/copilot/plans",
+  "desc": "GitHub Copilot 付费套餐（Pro $10 / Pro+ $39 / Max $100）内 Fusion 模型成本 7 折到 11/30；12/1 起同等任务要多耗约 43% credits，套餐价本身不变。",
+  "risk": "credits 口径只在 Copilot 内消耗、不能接 API；12/1 后成本反弹明显，重度 Fusion 用户要么趁月底跑量、要么换默认模型。"
+ },
+ {
+  "tag": "订阅黑五",
+  "tone": "discount",
+  "big": "付1送1",
+  "p": "xAI",
+  "m": "Grok Premium 买一送一",
+  "in": "—",
+  "out": "—",
+  "deadline": "2026-12-02",
+  "url": "https://x.ai/",
+  "desc": "Grok Premium（$30/月）黑五付 1 个月送 1 个月，折合 $15/月，约至 12/2 截止；订阅额度在 Grok / Grok Bot / Cursor 之间共用。",
+  "risk": "限合格账号、多数新号不可用；订阅内额度 ≠ API 额度；续费按 $30 原价自动扣。"
+ },
+ {
+  "tag": "每日免费",
+  "tone": "free",
+  "big": "每日重置",
+  "p": "AMD",
+  "m": "Radeon Cloud 中国站 每日推理额度",
+  "in": "—",
+  "out": "—",
+  "url": "https://www.amd.com/zh-cn/developer.html",
+  "desc": "AMD 中国站 Token Factory 按日送推理额度（pts 计量），北京时间每天 0 点重置：DeepSeek-V4.1-Flash / MiMo-V2.6-Flash 约 105 万 token/日，Qwen3.8-27B / Gemma-4-31B 等约 26 万；OpenAI 兼容接口、每日白拿能接 API，批量任务可天天跑。",
+  "risk": "当日额度不结转；典型限速 30 次/分、8 路并发，实际限额以账户页为准；模型位随目录轮换，接入前先测一条。"
+ },
  {
   "tag": "订阅折扣",
   "tone": "discount",
@@ -555,10 +632,10 @@ const PRICE_DATA = {
   "m": "Conatus Free",
   "in": "—",
   "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://www.qiniu.com/",
-  "desc": "实名后每天 1 亿 Token，单笔充值满 100 元升 10 亿/日；qiniu/conatus-free，1M 上下文，OpenAI / Anthropic 双协议。官网首页「双 11 每日 10 亿 Token 限免」就是这档。截止口径已核清：每日 1 亿走「1024 程序员节」档期，到 11/30 23:59 收；七牛双 11 整体活动到 12/31，那是 2000 万 0 元购 / 19.9 元秒杀 / 企业订阅计划另一条线，别把 12/31 当成这档的截止日。",
-  "risk": "每天 0 点清零不结转、缓存输入也计入、用完硬拒；融合模型不能指定厂商，官方写明勿用于生产。"
+  "deadline": "2026-12-31",
+  "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+  "desc": "实名后每天 1 亿 Token，单笔充值满 100 元升 10 亿/日；qiniu/conatus-free，1M 上下文，OpenAI / Anthropic 双协议。11/29 复核官方活动页：本期 Conatus 免费活动已延期至 12/31 23:59（原 11/30 收口口径作废，纠正 11/27 的「11/30 收」判断），官方 FAQ 原文写明「本期活动于 2026 年 12 月 31 日 23:59 结束，届时停止调用」。",
+  "risk": "每天 0 点清零不结转、缓存输入也计入、用完硬拒不扣余额；融合模型不能指定厂商，官方写明勿用于生产；12/31 后不自动转付费模型。"
  },
  {
   "tag": "双11免费领",
@@ -1090,7 +1167,7 @@ const PRICE_DATA = {
     {p:"Anthropic",m:"Claude Haiku 5.5",  in:"0.10",  out:"0.50",  cache:"$0.01", st:"flat", note:"≤100K tokens 低价，超限整单 5 倍；同分下 Muse Ember 更便宜"},
     /* Google */
     {p:"Google",  m:"Gemini 4 Hydrogen",  in:"1.50",  out:"7.50",  cache:"$0.075", st:"new", focus:true, note:"11/12 新发，$1.50/$7.50、1M 上下文、隐式缓存 $0.075；AA 51（默认高思考），免费层可用；AA 实测 xhigh 单任务约 $3.16，别只看单价"},
-    {p:"Google",  m:"Gemini 4 Carbon",    in:"2.00",  out:"10.00", cache:"$0.10", st:"new",  focus:true, note:"11/10 全面开放，AA 智能指数 59；首发价 $2/$10 只剩到 11/30，12/1 起 $4/$20、缓存 $0.20、Batch 同步翻倍；12/1 之后同级换 Neon（$3/$15）更划算"},
+    {p:"Google",  m:"Gemini 4 Carbon",    in:"2.00",  out:"10.00", cache:"$0.10", st:"up",   focus:true, note:"11/10 全面开放，AA 智能指数 59；首发价 $2/$10 明晚 11/30 到期，12/1 起 $4/$20、缓存 $0.20、Batch 同步翻倍；12/1 之后同级换 Neon（$3/$15）更划算"},
     {p:"Google",  m:"Gemini 4 Neon",      in:"3.00",  out:"15.00", cache:"$0.15", st:"new",  focus:true, note:"11/18 新发，由 Carbon 改编、插在 Carbon 与 Hydrogen 之间；12/1 Carbon 翻倍后它反而便宜 25%，隐式缓存 $0.15；Batch 价格未公布，先按 Standard 档做预算"},
     {p:"Google",  m:"Gemini 4 Argon",     in:"2.00",  out:"10.00", cache:"$0.10", st:"up",   focus:true, note:"促销到 11/30，12/1 翻倍到 $4/$20、缓存 $0.20；该跑的重活趁 11 月跑完，之后走 Neon 或 Batch"},
     {p:"Google",  m:"Gemini 3.1 Pro",     in:"2.00",  out:"12.00", cache:"$0.20", st:"flat", note:"Preview，>200K 输入加价"},
