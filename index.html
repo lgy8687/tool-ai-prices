@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-11-29",
+  updatedAt: "2026-11-30",
   priceUpdatedAt: "2026-11-29",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
@@ -1052,19 +1052,6 @@ const PRICE_DATA = {
   "url": "https://open.bigmodel.cn/",
   "desc": "开放平台注册 + 实名 + 建 Key 直接白嫖一排免费位：GLM-4.6V-Flash / glm-4.1v-thinking-flash 视觉理解与推理、cogview-3-flash 生图、cogvideox-flash 生视频，外加 GLM-4.7-Flash 对话，都是标准 API 接口、可接第三方客户端。",
   "risk": "免费位有速率限制，不适合跑量；视觉 / 生图 / 生视频位 11/20 才入优惠表，属长期免费档非限时活动，规则随时可能调整。"
-},
-{
-  "tag": "每周福利",
-  "tone": "free",
-  "big": "1亿",
-  "p": "智谱",
-  "m": "AutoClaw 第四周福利",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-29",
-  "url": "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
-  "desc": "11/23 00:00–11/29 23:59 登录 AutoClaw 国内版即领 1 亿 Tokens（折 10,000 积分），手机号登录自动到账、新老号都能领。另有两笔可叠加：新用户积分分 7 天发（第 1 天 1 万、2–6 天各 1,500、第 7 天 2,500，每天进应用才给）、升到 2.2.0 再领 5,000 积分（约 5,000 万 Tokens）。国际站同档只写 5,000 万 / 5,000 积分。",
-  "risk": "11/29 23:59 统一清零、不结转，别拖到周日晚上领；新用户那笔漏一天不补发、每笔到账后 7 天有效；额度锁在客户端内，导不出 API Key，只能在 AutoClaw 里花。"
 },
 {
   "tag": "额度加量",
