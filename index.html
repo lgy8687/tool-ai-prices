@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-11-30",
+  updatedAt: "2026-12-01",
   priceUpdatedAt: "2026-11-29",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
@@ -300,32 +300,6 @@ const PRICE_DATA = {
      deadline 留空 = 常态；填日期 = 自动倒计时、按紧迫度排序、过期置灰沉底。
      选卡纪律：本期所有「免费 / 限免 / 折扣 / 赠额 / 补贴」都上焦点；长期常态档与已失效提醒并入渠道比价下方的口径说明。 */
   focusItems: [
- {
-  "tag": "匿名模型限免",
-  "tone": "free",
-  "big": "免费",
-  "p": "Qoder / Qoder CN",
-  "m": "HungerG 匿名模型",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://qoder.com/",
-  "desc": "Qoder 双站匿名模型 HungerG 限免到 11/30 24:00（新加坡时间）：客户端内调用不扣 Credits、零余额账号也能用，思考强度调到「最大」同样 0 扣费；另有「经济」档位长期 0.0x。本期结束恢复按届时公示的计费系数计费。",
-  "risk": "只在 Qoder 客户端内生效、接不了自己的 API；团队版 / 企业版账号模型选择器里根本不显示；单账号有每日合理使用上限；国际站（美元）与国内站（人民币）账号独立不通用。"
- },
- {
-  "tag": "团队补贴",
-  "tone": "discount",
-  "big": "额度×2",
-  "p": "OpenAI",
-  "m": "ChatGPT Business 席位周额度翻倍",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://openai.com/chatgpt/pricing/",
-  "desc": "11/23–11/30 新建的 ChatGPT Business 工作区，合格 Standard / Premium 席位的每周用量翻倍、一直用到 12/31（官方 pricing 页确认）；$25/席/月、年付折 $20/席。这是 OpenAI 官方黑五唯一一场优惠——订阅全线没降价，只有用量赠送。",
-  "risk": "只补周用量不降价，12/31 后回常态；必须 11/30 前建好工作区；订阅额度 ≠ API 额度，拿订阅反代 API 会被封号。"
- },
  {
   "tag": "新客资源包",
   "tone": "discount",
@@ -338,19 +312,6 @@ const PRICE_DATA = {
   "url": "https://www.volcengine.com/activity/",
   "desc": "实名新客专享：¥100 资源包（值 ¥200）/ ¥150（值 ¥300）5 折购、1 个月有效，覆盖豆包 2.0 / 图片 5.5 / DeepSeek-V4.1-Flash；另有每日限量闪购 ¥40（值 ¥80），约 880 万豆包 2.1 token 或 6000 万 DeepSeek-V4.1-flash token。活动到 12/31。",
   "risk": "每人限 1 份、不含 Seedance 视频模型；资源包口径 ≠ 按量单价，别直接横比；1 个月有效期内要用完，过期作废。"
- },
- {
-  "tag": "编码工具",
-  "tone": "discount",
-  "big": "-30%",
-  "p": "GitHub",
-  "m": "Copilot Fusion 模型成本 7 折",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://github.com/features/copilot/plans",
-  "desc": "GitHub Copilot 付费套餐（Pro $10 / Pro+ $39 / Max $100）内 Fusion 模型成本 7 折到 11/30；12/1 起同等任务要多耗约 43% credits，套餐价本身不变。",
-  "risk": "credits 口径只在 Copilot 内消耗、不能接 API；12/1 后成本反弹明显，重度 Fusion 用户要么趁月底跑量、要么换默认模型。"
  },
  {
   "tag": "订阅黑五",
@@ -376,32 +337,6 @@ const PRICE_DATA = {
   "url": "https://www.amd.com/zh-cn/developer.html",
   "desc": "AMD 中国站 Token Factory 按日送推理额度（pts 计量），北京时间每天 0 点重置：DeepSeek-V4.1-Flash / MiMo-V2.6-Flash 约 105 万 token/日，Qwen3.8-27B / Gemma-4-31B 等约 26 万；OpenAI 兼容接口、每日白拿能接 API，批量任务可天天跑。",
   "risk": "当日额度不结转；典型限速 30 次/分、8 路并发，实际限额以账户页为准；模型位随目录轮换，接入前先测一条。"
- },
- {
-  "tag": "订阅折扣",
-  "tone": "discount",
-  "big": "5折",
-  "p": "Google",
-  "m": "AI Pro 年付 黑五",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://one.google.com/ai",
-  "desc": "新客档 11/27 已正式开放（现有订阅者提前档 11/20–11/26 已收）：年付 $199.99 → $99.99（首年 5 折），含 Gemini 4 Neon / Hydrogen、1M 上下文、5TB 网盘（可 6 人共享）、每月 $10 谷歌云赠金、Antigravity 编码额度（可用 Gemini 4 与 Claude 5.5）、1000 Flow 积分、YouTube Premium Lite。",
-  "risk": "国内 / 非支持地区账号常被锁区（判据是服务条款里的国家版本，不是 IP），换节点无效；只便宜首年，次年自动回 $199.99；年付一次付清不退；第三方渠道买的订阅不享；$10 赠金要手动领并预充 $5；这是订阅额度，不等于 API 额度，拿订阅反代 API 会被封号。"
- },
- {
-  "tag": "免费生图",
-  "tone": "free",
-  "big": "450 张",
-  "p": "火山方舟",
-  "m": "Seedream 免费生图额度",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://www.volcengine.com/product/ark",
-  "desc": "Seedream 4.5 给 200 张、4.0 给 200 张、5.0-lite 给 50 张，合计 450 张；公众号配图、电商详情、活动海报都够用一阵，按官方 0.13–0.3 元/张算约值几十到一百块。",
-  "risk": "三个模型要在控制台「开通管理」里逐个开通，额度不互通；开通时必须勾「安心体验模式」，不勾用完直接转按量计费；只有没开过模型服务的账号才有入口，老号可能翻不到。"
  },
  {
   "tag": "用量重置",
@@ -443,32 +378,6 @@ const PRICE_DATA = {
   "risk": "转售站促销，官方未公布结束时刻与限速，按 10 天算约到 12/4；不能当长期渠道，也别把它写成 DeepSeek 官方降价。"
  },
  {
-  "tag": "黑五",
-  "tone": "discount",
-  "big": "H3 免费",
-  "p": "PixVerse",
-  "m": "黑五多模型补贴",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://pixverse.ai/",
-  "desc": "黑五期间 MiniMax H3 免费、Nano Banana 不限量、Seedance 2.0 最高 90% off、Kling 4.0 80% off，Ultra 年付最高省 59%，到 11/30。",
-  "risk": "是视频 / 生图额度，不是文本 API，拿不到可导出的 key；商用授权与二次分发按平台条款，别直接拿去商业交付。"
- },
- {
-  "tag": "限免",
-  "tone": "free",
-  "big": "免费",
-  "p": "Devin",
-  "m": "SWE-2 Flash",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://cognition.ai/",
-  "desc": "SWE-2 Flash 在 Devin Desktop 与 Devin CLI 里免费用到 11/30，改仓库、跑多步编码任务不花额度。",
-  "risk": "只在 Devin 自家工具内，没有公开 API 价；免费期结束后的价格未公布，别把工作流绑死在一个未定价的模型上。"
- },
- {
   "tag": "新模型",
   "tone": "launch",
   "big": "免费层",
@@ -493,19 +402,6 @@ const PRICE_DATA = {
   "url": "https://www.aliyun.com/product/bailian",
   "desc": "11/16 正式发：2.4T 总参、1M 上下文、原生视觉，国内 ¥10 / ¥30、国际站 $1.50 / $4.50、缓存 ¥0.5。Terminal-Bench 4.0 同档每次尝试 token 从 289K 降到 151K、得分 37.9→48.5，单任务平均成本降 58%。",
   "risk": "AA 尚无独立评分、实测多在 Qoder 内，第三方横评还没出来；国内站 ¥10/¥30 折美元与 $1.50/$4.50 基本同价，别按汇率算两遍；预览版 qwen4-max-preview 已于 11/25 24:00 下线、2 折权益同步结束，代码里写死这个 ID 的现在会报错；正式版 qwen4-max 不受影响。"
- },
- {
-  "tag": "秒杀延期",
-  "tone": "discount",
-  "big": "0.1 元",
-  "p": "国家超算互联网",
-  "m": "5000 万 Token 量包",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://www.scnet.cn/",
-  "desc": "DeepSeek-V4.1-Flash / GLM-5.3-Flash 两款 5000 万 Token 量包 0.1 元秒杀，截止从 11/14 延到 11/30，每天 10:00 开卖；另新出 V4-Flash 5 亿量包 316 元（约 0.63 元 / 百万）。",
-  "risk": "纠正上期：11/15 曾按 11/14 收口把它下架，本次核到官方已延期。每账号 6 款特惠合计只能买 1 次，卖完即止；量包口径 ≠ 按量单价。"
  },
  {
   "tag": "限时免费",
@@ -560,19 +456,6 @@ const PRICE_DATA = {
   "risk": "只在华北 2（北京）地域；切别的地域或走 QwenCloud 新加坡站直接按量扣费，两套价目别混算；不支持 Batch 半价。"
  },
  {
-  "tag": "海外免费",
-  "tone": "free",
-  "big": "免费 TTS",
-  "p": "HeyGen",
-  "m": "Voice Turbo Free",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://docs.heygen.com/",
-  "desc": "官方开发者文档写明 11/30 前免费 API 请求、不扣积分余额；持 HeyGen API Key 选 heygen-voice-1-turbo-free 即可。",
-  "risk": "仅公共音色 / Voice 1 瞬时克隆，专业克隆不支持；每成员 30 次 / 分，官方说改期前会通知。"
- },
- {
   "tag": "官方降价",
   "tone": "cut",
   "big": "-20%",
@@ -598,19 +481,6 @@ const PRICE_DATA = {
   "desc": "11/18 上线，由 Carbon 改编、插在 Carbon（现 $2/$10，12/1 起 $4/$20）与 Hydrogen 之间；1M 上下文全程同价、隐式缓存 $0.15。12/1 Carbon 翻倍后，Neon 反而比 Carbon 正价便宜 25%。",
   "risk": "发布时 Batch / Flex 价未公布，批量任务先按 Standard 档做预算；默认高思考档会烧思考 token，看账单别只看单价。"
 },
- {
-  "tag": "夜间折扣",
-  "tone": "discount",
-  "big": "2 折",
-  "p": "百度千帆",
-  "m": "指定模型夜间",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://cloud.baidu.com/doc/qianfan/s/ymq8wwch2",
-  "desc": "22:00–08:00 指定模型 2 折（企业版：DeepSeek-V4.1-Flash / V4-Pro-0813 / GLM-5.3），个人版 ERNIE-5.5-Flash-Preview 夜间再 2.5 折；官方文档确认活动到 11/30 23:59，纠正之前保守写的 11/23。上一轮双11 新客首购已于 11/23 23:59 收口，同一时点千帆又挂上「双十二」新档（11/23–12/21，新客首购 5 折 / 老客首次续费 6 折），见另一张 Token Plan 卡。",
-  "risk": "只在订阅 / 实名口径生效，按量付费不适用；到期恢复原价，别把夜间价当全天价。"
- },
  {
   "tag": "每日免费",
   "tone": "free",
@@ -649,71 +519,6 @@ const PRICE_DATA = {
   "url": "https://marketing.qiniu.com/",
   "desc": "新客国产 1000 万 Token 秒杀 19.9 元；新老同享 1 亿 / 5 亿 Token 6 折；企业 AI 订阅闲时低至 1.2 折（包年 4 折 × 闲时 0.3）。",
   "risk": "秒杀限量限购 1 个；先领 5200 元代金券再下单，券有满减门槛且秒杀品可能不叠加。"
- },
- {
-  "tag": "新人额度",
-  "tone": "free",
-  "big": "7000万",
-  "p": "阿里云",
-  "m": "百炼新人免费 Token",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://www.aliyun.com/product/bailian",
-  "desc": "实名后领 7000 万–1 亿免费 Token，90 天有效，覆盖 Qwen3.8、DeepSeek、GLM、Kimi 等 70+ 模型；Token Plan 新客首购 5 折（Lite 19.5 元/月、Essential 39.5 元/月）同样到 11/30 23:59。",
-  "risk": "是 70+ 模型各约 100 万的加总口径；仅限华北2（北京），用完可能自动转按量。"
- },
- {
-  "tag": "每日免费",
-  "tone": "free",
-  "big": "2000万/日",
-  "p": "火山方舟",
-  "m": "实名免费额度",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://www.volcengine.com/product/ark",
-  "desc": "实名后四个模型合计每天 2000 万+ Token 自动刷新，0 点重置不累积，接点前先建 API Key。",
-  "risk": "必须在控制台手动开通模型，否则有 Key 也调不通；额度按天刷、不结转。"
- },
- {
-  "tag": "不限量",
-  "tone": "free",
-  "big": "不限量",
-  "p": "国家超算互联网",
-  "m": "客户端旗舰模型",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://www.scnet.cn/",
-  "desc": "下载最新版客户端即享旗舰模型词元不限量、AI 调用不受限；11/9 起新注册再领 1 亿词元。",
-  "risk": "权益锁客户端内、不是通用 API；1 亿仅限科学计算智能体，Token Plan 5.4 折起另算。"
- },
- {
-  "tag": "时段折扣",
-  "tone": "discount",
-  "big": "夜间 4 折",
-  "p": "阿里",
-  "m": "Qwen3.8 Flash",
-  "in": "0.11",
-  "out": "0.39",
-  "deadline": "2026-11-30",
-  "url": "https://www.aliyun.com/product/bailian",
-  "desc": "Token Plan 里 22:00–08:00 只扣四成额度，批量摘要、向量化、代码库扫描这类不急的活挪到夜里。",
-  "risk": "只在订阅制内生效，按量付费不享受；Credits ≠ Token，套餐池不含 Kimi。"
- },
- {
-  "tag": "首发价",
-  "tone": "launch",
-  "big": "-50%",
-  "p": "Google",
-  "m": "Gemini 4 Carbon",
-  "in": "2.00",
-  "out": "10.00",
-  "deadline": "2026-11-30",
-  "url": "https://ai.google.dev/gemini-api/docs/pricing",
-  "desc": "现在 $2 / $10 是 12/1 正价的一半，Batch 再半价。重活、长链 Agent、多步调试趁 11 月跑完。",
-  "risk": "比 Argon 多烧思考 token；11/13 起输出超 32K 的请求超时失败也计费；12/1 不只牌价翻倍，缓存 $0.10→$0.20、Batch / Flex $1/$5→$2/$10、Priority $3.60/$18→$7.20/$36 同步翻。"
  },
  {
   "tag": "双11开跑",
@@ -911,19 +716,6 @@ const PRICE_DATA = {
   "risk": "1% 是按对标模型牌价折算、不是固定单价，实际账单看端砚计费；只到 12/9，之后涨到 10%；科学多模态是强项，通用中文写作未必比 GLM / HY 顺手。"
  },
  {
-  "tag": "客户端免费",
-  "tone": "free",
-  "big": "免费",
-  "p": "腾讯 / WorkBuddy",
-  "m": "Hy4 flash 客户端",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://hy.tencent.ai/research/hy4-flash",
-  "desc": "WorkBuddy 模型选择器已上 Hy4 flash，11/30 前限时免费：每天给一份免费额度，用完才扣 credits。文档处理、PPT、简单前端、电脑操作这类日常活直接扔给它，付费积分留给硬任务。",
-  "risk": "只在客户端内、导不出 API Key，每日额度当天清零；默认 300K 上下文，调到 600K / 960K 会更快吃光额度；与 TokenHub API 五折是两条独立通道。"
- },
- {
   "tag": "视频新价",
   "tone": "launch",
   "big": "-34%",
@@ -961,19 +753,6 @@ const PRICE_DATA = {
   "url": "https://cloud.baidu.com/product/wenxinworkshop",
   "desc": "百川 AI 新号一次性送 ¥80（约 1000 万 tokens、3 个月、无需绑卡）；百度千帆 17 款模型各送 100 万 tokens（3 个月、仅在线推理）；AMD Token Lab 开发者会员送 10 点数、30 天访问 AMD 卡托管的开源模型（DeepSeek V4 / Qwen3.8 / GLM-5.3 等）。",
   "risk": "三笔都是一次性注册额度、3 个月有效不刷新；AMD 点数按模型扣、口径各家不通用；GonkaRouter / Vectoree 这类送额度的第三方网关有中转风险，别传隐私代码。"
-},
-{
-  "tag": "夜间折扣",
-  "tone": "discount",
-  "big": "2.5 折",
-  "p": "百度千帆",
-  "m": "ERNIE-5.5-Flash-Preview",
-  "in": "—",
-  "out": "—",
-  "deadline": "2026-11-30",
-  "url": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
-  "desc": "11/11 发布、11/19 补齐千帆文档：日间 8:00-22:00 五折（忙时刊例 ¥2/¥8，折后 ¥1/¥4），夜间 22:00-次日 8:00 二五折（¥0.5/¥2），到 11/30 23:59；2800 亿总参 / 140 亿激活、1M 上下文，Terminal-Bench 4.0 拿 46.5。权重承诺 11/25 前按 Apache 2.0 开源。",
-  "risk": "官方自己标注是后训练未完成的中间版，能力有缺陷、追求稳定别切主力；折扣只覆盖这个 Preview 模型，且是千帆站内价，别拿它跟 Qwen4-Max 正式版横比。"
 },
 {
   "tag": "新人额度",
@@ -1039,19 +818,6 @@ const PRICE_DATA = {
   "url": "https://www.zhipuai.cn/zh/research/164",
   "desc": "11/23 起 GLM-5.4 向 GLM Coding Plan 全量用户开放，同步上线 ZCode / Trae / WorkBuddy / Qoder：V2 / V3 / 团队版额度提到 1.5 倍（Lite 1 万→1.5 万、Pro 6 万→9 万、Max 14 万→21 万积分），20 万上下文、最大输出 6.4 万，加量不加价。",
   "risk": "API 尚未开放、待安全评估，现在只能用订阅 + 客户端；Loop 架构容易进「长时间思考」，简单任务也可能多烧额度，别把加量当纯白送；权重计划开源不等于现在能本地跑。"
-},
-{
-  "tag": "黑五免费",
-  "tone": "free",
-  "big": "1000万/日",
-  "p": "HiAPI（转售站）",
-  "m": "DeepSeek V4.1 Flash 黑五",
-  "in": "0.44",
-  "out": "1.32",
-  "deadline": "2026-11-30",
-  "url": "https://hiapi.ai/zh/promotions/black-friday",
-  "desc": "11/24–11/30（太平洋时间）每天送 1000 万 tokens 的 DeepSeek V4.1 Flash，OpenAI 兼容接口；同档还有充值加赠最高 10%（每人封顶 $50）、图/视频/音频消费返最高 20%（封顶 $100，12/3 到账），自动参与无需优惠码。",
-  "risk": "条件是账号至少成功充值过一次、金额不限；免费额每天 0 点（PT）清零不结转，限 10 次/分、并发 2；转售站报价 $0.44/$1.32 比官方闲时 $0.15/$0.60 贵约 47%，白拿行、当长期渠道不行，企业账户不参与。"
 },
 {
   "tag": "官方兑换码",
