@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   priceUpdatedAt: "2026-12-02",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
@@ -413,7 +413,7 @@ const PRICE_DATA = {
   "out": "—",
   "deadline": "",
   "url": "https://open.bigmodel.cn/",
-  "desc": "新用户连上 BigModel 自动到账：GLM-5.3 每天 300 万 + GLM-5.3-Flash 每天 500 万，连送 5 天共 4000 万；白天也能用，不用蹲夜间档。",
+  "desc": "新用户连上 BigModel 自动到账：GLM-5.4 每天 300 万 + GLM-5.3-Flash 每天 500 万，连送 5 天共 4000 万；白天也能用，不用蹲夜间档。",
   "risk": "按天发、不累积，仅客户端内额度；与「每天 3 亿夜间额度」「周末 5 亿包」是三套不同口子，别混着算。"
  },
  {
@@ -1037,6 +1037,71 @@ const PRICE_DATA = {
   "url": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
   "desc": "官方活动 9/10–12/9：在杭个人购 Coding Plan 季卡减 44%、年卡减 51%（Lite 年卡 ¥1416→¥693.84），上城区企业年卡减 55%、单家上限 100 万；先申请审核再享折扣价，名额先到先得。",
   "risk": "硬门槛：在杭工作要杭州社保参保证明、学生要杭州高校学信网验证，非杭州不可申请；激活后不退款不转让，季卡年卡二选一。"
+ },
+ {
+  "tag": "限免接口",
+  "tone": "free",
+  "big": "0元限免",
+  "p": "Perplexity",
+  "m": "Orchestrator 双 Flash",
+  "in": "—",
+  "out": "—",
+  "deadline": "2026-12-15",
+  "url": "https://docs.perplexity.ai/docs/agent-api/models",
+  "desc": "Perplexity 把 Orchestrator API 里的 GLM-5.3-Flash 与 DeepSeek V4.1 Flash 输入/输出/缓存读全调到 $0，每组织每模型 100 万 TPM、500 万 TPH，兼容 OpenAI / Anthropic 接口，官方模型页标注到 12/15；GLM 款到期后恢复 $0.15/$0.50。",
+  "risk": "必须先绑卡往 API 余额充过值才解锁（$0 不等于免绑卡，阿勇无海外卡需留意）；缓存读也占 500 万/小时额度；撞限只返 429 不扣费；官方模型表只明确列了 GLM 款的 $0 促销，DeepSeek 款以聚合站口径为准，别当长期免费。"
+ },
+ {
+  "tag": "转免费",
+  "tone": "free",
+  "big": "免费",
+  "p": "Particle AI",
+  "m": "Particle-1（OpenRouter）",
+  "in": "—",
+  "out": "—",
+  "deadline": "",
+  "url": "https://openrouter.ai/particle-1/particle-1",
+  "desc": "12/4 起在 OpenRouter 从 $0.07/$0.50 直接转为 $0/$0，104 万上下文、闭源权重；官方聚合路由免费位又多一张，做通用任务可先小额试。",
+  "risk": "OpenRouter 免费位是滚动的，随时可能改回付费或下架，别当长期主力；闭源权重不能自部署；路由命中不同端点质量有差异，跑重要任务前先测。"
+ },
+ {
+  "tag": "每月免费",
+  "tone": "free",
+  "big": "100万/月",
+  "p": "Gonka Broker",
+  "m": "每月免费额度",
+  "in": "—",
+  "out": "—",
+  "deadline": "",
+  "url": "https://gonkabroker.com/free-llm-api",
+  "desc": "官方免费页写明每账号每月至少 100 万 tokens：GLM-5.3-Flash / DeepSeek V4 Flash 各约 120 万、BGE-M3 约 600 万、MiniMax M2 约 100 万；邮箱或 Google 注册免绑卡，每月 1 日重置，OpenAI SDK 改 base URL 即可调。",
+  "risk": "每月 1 日重置、没用完不结转；有付费余额时先扣免费额度；官方只写按 fair use 限速、未给具体 RPM；需能访问海外站点。"
+ },
+ {
+  "tag": "每日积分",
+  "tone": "free",
+  "big": "5000分/天",
+  "p": "科大讯飞",
+  "m": "Loomy 桌面助理",
+  "in": "—",
+  "out": "—",
+  "deadline": "",
+  "url": "https://loomy.xunfei.cn/",
+  "desc": "官网下载客户端、微信扫码登录：注册 5000 积分（永久不清零）+ 新手任务 1 万 + 邀请码 5000，合计最高 2.5 万；此后每天登录再补 5000 积分，可切 DeepSeek / GLM-5.3-Flash / Qwen3.8-Flash / 星火 Spark-X2.6。",
+  "risk": "每日 5000 是刷新不是叠加、当天不用作废；积分只能抵模型调用不能提现、不是 API Key；网上邀请码多是作者推广码；反代给别的工具用有封号风险，重要账号别这么折腾。"
+ },
+ {
+  "tag": "每日限量",
+  "tone": "free",
+  "big": "每日限量",
+  "p": "AtomGit 华为",
+  "m": "AtomCode 免费名额",
+  "in": "—",
+  "out": "—",
+  "deadline": "",
+  "url": "https://atomgit.com/",
+  "desc": "AtomCode CodingPlan 每日限量免费名额：Lite 版每日 1000 份（30 天有效、每 5 小时 800 次，含 DeepSeek-V4-Flash / Qwen3-VL），Pro 体验版每日 100 份（早 10 点刷新、7 天、GLM-5.2），Pro 长效版每日 100 份需仓库 PR 合入；装客户端 /login 自动发最高档。",
+  "risk": "只有第三方速报口径补录、官方博客无单独公告，具体名额与时长以 AtomGit 官方文档和客户端当期显示为准；名额先到先得当天领完就没；AtomGit 是华为代码托管平台，与华为云码道不是一个产品。"
  }
 ],
   items: [
