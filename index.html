@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-12-06",
+  updatedAt: "2026-12-07",
   priceUpdatedAt: "2026-12-05",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
@@ -1101,12 +1101,6 @@ const PRICE_DATA = {
   "in": "—", "out": "—", "deadline": "2026-12-14", "url": "https://www.workbuddy.cn/",
   "desc": "官方 11/30 公告：12/1–12/14 在 WorkBuddy 国际版模型列表选 DeepSeek V4.1 Flash 不扣积分，适合把两周的代码、日常任务先跑在这个高性价比模型上。",
   "risk": "只限国际版，国内版规则另算；官方未写具体时区，建议按 12/14 00:00 前完成；客户端内免费不等于可导出 API Key。"
- },
- {
-  "tag": "新客试用", "tone": "free", "big": "免费试用", "p": "TRAE 中国版", "m": "MiniMax M4",
-  "in": "—", "out": "—", "deadline": "2026-12-06", "url": "https://www.trae.cn/",
-  "desc": "新注册用户升级最新版后，12/6 23:59 前可在模型列表免费体验新旗舰 MiniMax M4（官方按量 $0.80/$3.10）；想试多模态输入趁这两天。",
-  "risk": "仅新注册用户，资源有限、高峰可能排队；客户端体验与 API 额度不是一回事。" 
  },
  {
   "tag": "开放路由", "tone": "free", "big": "0元", "p": "OpenRouter", "m": "Recursive Flint 1.1 :free",
