@@ -229,7 +229,7 @@
 
 <main>
   <section id="focus" style="margin-top:0">
-    <p class="focus-hint">免费、限免、折扣、赠额、补贴，凡是能白拿或少花钱的都在这。按到期时间排，过期自动沉底；底部导航可直达各版块。<b>价格表 3 天一核，最近核对 2026-12-05。</b></p>
+    <p class="focus-hint">免费、限免、折扣、赠额、补贴，凡是能白拿或少花钱的都在这。按到期时间排，过期自动沉底；底部导航可直达各版块。<b>价格表 3 天一核，最近核对 2026-12-08。</b></p>
     <div class="grid" id="grid"></div>
   </section>
 
@@ -250,7 +250,7 @@
   </section>
   <section id="cheaper-than-official">
     <h2>哪些主流模型在中转渠道比官方便宜？</h2>
-    <p class="diff-intro">11/5 逐站核对的结论：<b>同一个模型，厂商官方、阿里云百炼、火山方舟、七牛云 AI 广场的刊例价几乎完全一致</b>（Kimi K3.1 Pro ¥13/¥68、GLM-5.3 ¥8/¥28、DeepSeek V4.1 Flash 高峰 ¥2/¥8、闲时 ¥1/¥4，单位元 / 百万 Token）。真正拉开账单的是四种机制：第三方托管端点、官方限时折扣、Batch / 闲时、包月订阅。注意：聚合路由首页显示的是最低端点价，有些甚至是缓存读价或不参与标准路由的端点；本期已逐行打开 providers 列表核对托管方与口径，无法同口径对比的一律不进报价列。下表按这四类分列，价格统一折算美元 / 百万 Token（人民币按 1:7），核对日期 2026-12-05。</p>
+    <p class="diff-intro">11/5 逐站核对的结论：<b>同一个模型，厂商官方、阿里云百炼、火山方舟、七牛云 AI 广场的刊例价几乎完全一致</b>（Kimi K3.1 Pro ¥13/¥68、GLM-5.3 ¥8/¥28、DeepSeek V4.1 Flash 高峰 ¥2/¥8、闲时 ¥1/¥4，单位元 / 百万 Token）。真正拉开账单的是四种机制：第三方托管端点、官方限时折扣、Batch / 闲时、包月订阅。注意：聚合路由首页显示的是最低端点价，有些甚至是缓存读价或不参与标准路由的端点；本期已逐行打开 providers 列表核对托管方与口径，无法同口径对比的一律不进报价列。下表按这四类分列，价格统一折算美元 / 百万 Token（人民币按 1:7），核对日期 2026-12-08。</p>
     <div class="tablewrap">
       <table class="diff-table">
         <thead>
@@ -283,7 +283,7 @@
 <footer>
   数据来源：各厂商官方定价页、OpenRouter 模型渠道报价、七牛云 11/5 八入口横评 ·
   价格随时可能变动，下单前以厂商官网与渠道当期报价为准 · 涨跌标注以上一期价格为基准 ·
-  DeepSeek / xAI 等标注为闲时或短上下文标准价 · 渠道比价为 2026-12-05 公开报价快照，人民币按 1:7 折算，不代表该渠道全部模型 · 本期为第 32 期观察同步（价格表 3 天一核，焦点每日更新） · 上方优惠卡片墙收录本期全部免费 / 限免 / 折扣 / 赠额 / 补贴，按到期日自动倒计时、窗口过期自动沉底；  重复的「活动动态」清单已合并移除，常态档与失效提醒并入渠道比价口径说明
+  DeepSeek / xAI 等标注为闲时或短上下文标准价 · 渠道比价为 2026-12-08 公开报价快照，人民币按 1:7 折算，不代表该渠道全部模型 · 本期为第 33 期观察同步（价格表 3 天一核，焦点每日更新） · 上方优惠卡片墙收录本期全部免费 / 限免 / 折扣 / 赠额 / 补贴，按到期日自动倒计时、窗口过期自动沉底；  重复的「活动动态」清单已合并移除，常态档与失效提醒并入渠道比价口径说明
 </footer>
 
 <script>
@@ -292,8 +292,8 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-12-07",
-  priceUpdatedAt: "2026-12-05",
+  updatedAt: "2026-12-08",
+  priceUpdatedAt: "2026-12-08",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
      tone 配色：free 绿 / discount 橙 / launch 蓝 / cut 紫 / steady 灰。
@@ -1118,7 +1118,7 @@ const PRICE_DATA = {
   "tag": "订阅折扣", "tone": "discount", "big": "官网8折", "p": "智谱 BigModel", "m": "GLM Coding Plan 月付现价",
   "in": "—", "out": "—", "deadline": "", "url": "https://bigmodel.cn/",
   "desc": "智谱官网 GLM Coding Plan 月付现价约 8 折：Lite 94.4（划线 118）、Pro 430.4（538）、Max 862.4（1078）；11/23 起 GLM-5.4 全量开放、周额度升至 5.3 的 1.5 倍。想上 Coding Plan 的这档更便宜。",
-  "risk": "是订阅套餐折扣、不是按量 API 降价；官方未写结束时间，12/5 第三方核验官网结算页，实付以结算页为准；季付 8 折、年付 7 折常驻，别和卡 48 的 GLM-5.3-Flash 五折混为一谈。"
+  "risk": "是订阅套餐折扣、不是按量 API 降价；官方未写结束时间，12/5 第三方核验官网结算页，实付以结算页为准；纠正上期：包季 8 折 / 包年 7 折已于 12/7 从官方概览页下架，现仅月付现价约 8 折；别和卡 48 的 GLM-5.3-Flash 五折混为一谈。"
  },
   {
   "tag": "新人额度", "tone": "free", "big": "1亿/10亿", "p": "雄安国际TOKEN", "m": "中国移动×雄安 新用户 Free 套餐",
@@ -1131,6 +1131,18 @@ const PRICE_DATA = {
   "in": "—", "out": "—", "deadline": "2026-12-08", "url": "https://platform.minimaxi.com/docs/m-plan/intro",
   "desc": "MiniMax 官方配合 M4 在 LINUX DO 办两轮 M Plan 月卡赠送：①100 张 Go 月卡抽奖（原价 49 元/月，12/7 11:30 已截止）；②10 张 Build 月卡征集（原价 469 元/月、12 倍 Go 用量），写具体使用反馈即可参与，12/8 12:00 截止。",
   "risk": "是抽奖/征集、不是注册即领，名额极少（Build 仅 10 张）；需回帖+被选中，兑换码有效期到 2027/2/28；M Plan 是订阅制权益非 API 按量降价，Go 档不含 H3 视频；以官方帖原文为准。"
+ },
+  {
+  "tag": "办卡福利", "tone": "launch", "big": "3份月卡", "p": "农业银行 × Kimi", "m": "Kimi 联名卡 新户礼",
+  "in": "—", "out": "—", "deadline": "2026-12-31", "url": "https://www.abchina.com/",
+  "desc": "12/8 优惠速报新进：农行 × Kimi 联名信用卡，新户消费达标领 3 份 Kimi 会员月卡，活动关窗 12/31。银行办卡渠道福利，不是 API 按量额度。",
+  "risk": "要开卡 + 消费达标才给会员月卡，不是注册即领、更不是可导出 API Key；会员月卡与 API 额度两套口径不能横比；免年费 / 自动续费条款先看银行活动页；12/8 速报单源，以农行官网为准。"
+ },
+  {
+  "tag": "办卡补贴", "tone": "launch", "big": "30亿算力", "p": "浦发 × 千问", "m": "云智版信用卡 开卡礼",
+  "in": "—", "out": "—", "deadline": "2026-12-31", "url": "https://www.spdb.com.cn/",
+  "desc": "12/8 优惠速报新进：浦发云智版信用卡开卡领 170 元券包 + 最高 30 亿千问算力补贴，活动关窗 12/31。看着数字大，实质是办卡引流的算力权益。",
+  "risk": "要开卡才给，券包与「最高 30 亿算力」按活动细则分档、多限客户端内额度，不等于可按量调用的 API Token；补贴口径与各家积分不可横比；12/8 速报单源，以浦发活动页为准。"
  }
  ],
   items: [
@@ -1141,7 +1153,7 @@ const PRICE_DATA = {
     {p:"OpenAI",  m:"GPT-6.1 Sol",        in:"2.00",  out:"10.00", cache:"$0.10", st:"flat", note:"中高质量任务备选，已被 11/18 的 6.2 Sol 同价接棒"},
     {p:"OpenAI",  m:"GPT-6.1 Terra",      in:"1.00",  out:"5.00",  cache:"$0.05", st:"new",  focus:true, note:"10/26 上架，比 Sol 便宜一半、快 3 倍；跑量主力"},
     {p:"OpenAI",  m:"GPT-6 Sol",          in:"2.00",  out:"10.00", cache:"—",     st:"flat", note:"上一代同价在跑，可被 6.1 系替代"},
-    {p:"OpenAI",  m:"GPT-6 Luna",         in:"0.10",  out:"0.50",  cache:"$0.01", st:"flat", note:"全场最低价档，Batch 再半价；子任务已被 Muse Ember 抢位"},
+    {p:"OpenAI",  m:"GPT-6 Luna",         in:"0.10",  out:"0.50",  cache:"$0.01", st:"flat", note:"全场最低价档，Batch 再半价；12/11 起 gpt-5-nano 迁入本档（nano 输入 $0.05→$0.10 翻倍），低价跑量重算账；子任务已被 Muse Ember 抢位"},
     {p:"OpenAI",  m:"GPT-5.6 Sol",        in:"5.00",  out:"30.00", cache:"$0.50", st:"up",   note:"促销 $4/$20 已于 11/30 结束，12/1 无公告静默回牌价 $5/$30（缓存 $0.50，>272K 长上下文 $10/$45）；已被 GPT-6.2 Sol（$2/$10）同价替代，别再为它做预算"},
     {p:"OpenAI",  m:"GPT-5.6 Terra",      in:"2.00",  out:"12.00", cache:"—",     st:"flat", note:"涨价未发生，但已被 6.1 Terra 全面取代"},
     {p:"OpenAI",  m:"GPT-5.6 Luna",       in:"0.20",  out:"1.20",  cache:"—",     st:"flat", note:"已被 GPT-6 Luna 全面替代"},
@@ -1156,7 +1168,7 @@ const PRICE_DATA = {
     {p:"Google",  m:"Gemini 4 Hydrogen",  in:"1.50",  out:"7.50",  cache:"$0.075", st:"new", focus:true, note:"11/12 新发，$1.50/$7.50、1M 上下文、隐式缓存 $0.075；AA 51（默认高思考），免费层可用；AA 实测 xhigh 单任务约 $3.16，别只看单价"},
     {p:"Google",  m:"Gemini 4 Carbon",    in:"4.00",  out:"20.00", cache:"$0.20", st:"up",   focus:true, note:"首发价 $2/$10 已结束，12/1 官方落地 $4/$20、缓存 $0.20，Batch/Flex/Priority 同步翻倍；同级换 Neon（$3/$15）便宜 25%，难题才上 Carbon"},
     {p:"Google",  m:"Gemini 4 Neon",      in:"3.00",  out:"15.00", cache:"$0.15", st:"new",  focus:true, note:"11/18 新发，由 Carbon 改编、插在 Carbon 与 Hydrogen 之间；12/1 Carbon 翻倍后它反而便宜 25%，隐式缓存 $0.15；Batch 价格未公布，先按 Standard 档做预算"},
-    {p:"Google",  m:"Gemini 4 Argon",     in:"4.00",  out:"20.00", cache:"$0.20", st:"up",   focus:true, note:"与 Carbon 同步：11/30 首发价止，12/1 起 $4/$20、缓存 $0.20；重活改走 Neon（$3/$15）或 Batch 半价"},
+    {p:"Google",  m:"Gemini 4 Argon",     in:"4.00",  out:"20.00", cache:"$0.20", st:"up",   focus:true, note:"与 Carbon 同步：11/30 首发价止，12/1 起 $4/$20、缓存 $0.20；12/15 起下线、旧请求转 Carbon（$4/$20）计费；同级改走 Neon（$3/$15）或 Batch 半价，脚本提前改 ID"},
     {p:"Google",  m:"Gemini 3.1 Pro",     in:"2.00",  out:"12.00", cache:"$0.20", st:"flat", note:"Preview，>200K 输入加价"},
     {p:"Google",  m:"Gemini 3.8 Flash",   in:"0.75",  out:"3.75",  cache:"$0.075",st:"up",   note:"促销到 12/31，2027/1/1 翻倍；多模态+1M 上下文"},
     {p:"Google",  m:"Gemini 3.1 Flash-Lite",in:"0.25",out:"1.50",  cache:"$0.025",st:"flat", note:"Google 低价档"},
@@ -1177,7 +1189,7 @@ const PRICE_DATA = {
     {p:"腾讯",    m:"混元 HY3",           in:"0.132", out:"0.528", cache:"$0.033",st:"flat", focus:true, note:"中文低价档最稳，连续 9 期未动；中文日常继续主力"},
     {p:"腾讯",    m:"混元 Hy4 flash",     in:"0.07",  out:"0.28",  cache:"$0.003",st:"up",   focus:true, note:"11/16 发布、11/18 开源三版权重（Tencent Hy License）；TokenHub 五折 11/30 12:00 已结束，API 回目录价 ¥0.5/¥2、缓存 ¥0.02（官方美元对照 $0.070/$0.281）；WorkBuddy 客户端限免延期到 12/31（每日额度分配、触顶扣积分）"},
     {p:"腾讯",    m:"混元 HY4",           in:"0.42",  out:"1.25",  cache:"$0.021",st:"flat", focus:true, note:"11/4 正式版，TokenHub 按量 5 折延续到 12/31 23:59（本行是 5 折后实付，2027/1/1 回 ¥6/¥18）；Token Plan 2.5 折已于 11/30 12:00 结束；WorkBuddy 客户端限免是 Hy4 flash 的（延到 12/31）"},
-    {p:"腾讯",    m:"混元 HY4 preview",   in:"0.834", out:"2.501", cache:"$0.042",st:"flat", note:"已被正式版取代，同规格却贵一倍；腾讯云侧 Hy4 preview 12/7 下线，依赖它的提前迁移"},
+    {p:"腾讯",    m:"混元 HY4 preview",   in:"0.834", out:"2.501", cache:"$0.042",st:"flat", note:"已被正式版取代，同规格却贵一倍；腾讯云侧 Hy4 preview 已于 12/7 下线（官方迁移文档确认），旧 ID 尽快迁到 HY4 正式版"},
     /* 智谱 */
     {p:"智谱",    m:"GLM-5.4",            in:"1.40",  out:"4.40",  cache:"$0.26",   st:"new",  note:"12/2 标准按量 API 上线，国内 ¥8/¥28、缓存命中 ¥2，与 5.3 同价；1M 上下文、图片/视频/文件输入，强制深度思考且默认最高档，轻量任务手调 low/high"},
     {p:"智谱",    m:"GLM-5.3",            in:"1.40",  out:"4.40",  cache:"$0.26",   st:"flat", note:"旗舰档，权重开放有条件；官方缓存命中 ¥2/百万"},
@@ -1200,7 +1212,8 @@ const PRICE_DATA = {
     {p:"Mistral", m:"Small 4",            in:"0.15",  out:"0.60",  cache:"—",     st:"flat", note:"开源轻量，欧洲合规之选"},
     {p:"Mistral", m:"Medium 3.5",         in:"1.50",  out:"7.50",  cache:"—",     st:"flat", note:"中间档，存在感一般"},
     {p:"华为",    m:"openPangu-2.1-Pro",   in:"0.11",  out:"0.45",  cache:"$0.002",st:"new", note:"11/15 上线（贵阳一区）：¥0.8/¥3.2、512K 上下文、缓存 ¥0.016；Pangu 2.0 Pro/Flash 11/30 下线"},
-    {p:"Mistral", m:"Codestral 25.08",    in:"0.30",  out:"0.90",  cache:"—",     st:"flat", note:"代码专用，128K 上下文"}
+    {p:"Mistral", m:"Codestral 25.08",    in:"0.30",  out:"0.90",  cache:"—",     st:"flat", note:"代码专用，128K 上下文"},
+    {p:"Amazon",  m:"Amazon Ergo 1.0",     in:"1.00",  out:"3.00", cache:"$0.03", st:"new",  note:"re:Invent 2026（12/1）Bedrock 正式 GA：1.1T 开放权重、1M 上下文、400+ tok/s；$1/$3 为跨区域推理标价、缓存读 $0.03，对标 GPT-6.2 Sol（$2/$10）便宜一半；自部署需数百 GB 权重，只作成本参照"}
   ],
   /* 渠道比价 —— 每期按官方页与渠道报价复核，价格单位统一在 price / unit 字段。
      g 分组：route 第三方托管 / official 官方限时与订阅 / mech Batch·闲时·资源包 / warn 渠道反而更贵
@@ -1210,7 +1223,7 @@ const PRICE_DATA = {
     {g:"route", tag:"厂商自营端点", m:"MiniMax M3.1 Flash", off:"¥1 / ¥4 官方直连 ≈ $0.143 / $0.571", ch:"MiniMax 官方在 OpenRouter 的自营端点", how:"11/11 核 providers 表：这个 $0.075/$0.30 的低价端点由 MiniMax 自己托管，占该模型 84.9% 流量；另外 12 家第三方端点仍是 $0.15/$0.60", price:"$0.075 / $0.30", unit:"$/1M · 命中自营端点", save:"输入 −48% · 输出 −48%", win:"官方直连价目页 ¥1 / ¥4、缓存读 ¥0.10；只有路由命中自营端点才半价，别写成第三方降价", tone:"down", src:'<a href="https://platform.minimaxi.com/docs/guides/pricing-paygo" target="_blank" rel="noopener noreferrer">MiniMax 官方价目</a> · <a href="https://openrouter.ai/minimax/minimax-m3.1-flash" target="_blank" rel="noopener noreferrer">OR providers</a>'},
     {g:"route", tag:"端点区间", m:"DeepSeek V4.1 Flash 1017", off:"$0.15 / $0.60（官方闲时）", ch:"OpenRouter 40+ 端点主流区间", how:"11/11 核 providers 表：DeepSeek 自营端点就是 $0.15/$0.60；主流第三方输入 $0.11–$0.30、输出 $0.50–$1.20", price:"$0.11–$0.30 / $0.50–$1.20", unit:"$/1M · 普通未缓存输入 / 输出", save:"基本持平", win:"首页 $0.006/$0.50 是 Relace 单端点（缓存读 $0.005、命中率约 91%、61 tok/s），不是通用价；按路由实际命中结算", tone:"flat", src:'<a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017" target="_blank" rel="noopener noreferrer">OR providers</a> · <a href="https://api-docs.deepseek.com/quick_start/pricing/" target="_blank" rel="noopener noreferrer">DeepSeek 官方</a>'},
     /* ② 官方限时折扣 / 订阅权益 */
-    {g:"official", tag:"官方折扣", m:"腾讯混元 HY4", off:"$0.834 / $2.501", ch:"腾讯云 TokenHub 按量 5 折", how:"¥3 / ¥9 每百万；OR 上 tencent/hy4 唯一托管方也是腾讯云自营，同价 5 折", price:"$0.42 / $1.25", save:"输入 −50% · 输出 −50%", win:"到 12/31；2027/1/1 回目录价 ¥6 / ¥18；11/4 上架的是正式版，不是 preview", tone:"down", src:'<a href="https://cloud.tencent.com/document/product/1823/130055" target="_blank" rel="noopener noreferrer">腾讯云价目</a> · <a href="https://openrouter.ai/tencent/hy4" target="_blank" rel="noopener noreferrer">OR providers</a>'},
+    {g:"official", tag:"官方折扣", m:"腾讯混元 HY4", off:"$0.834 / $2.501", ch:"腾讯云 TokenHub 按量 5 折", how:"¥3 / ¥9 每百万；OR 上 tencent/hy4 唯一托管方也是腾讯云自营，同价 5 折", price:"$0.42 / $1.25", save:"输入 −50% · 输出 −50%", win:"到 12/31；2027/1/1 回目录价 ¥6 / ¥18；11/4 上架的是正式版，不是 preview；12/8 复核：preview 已于 12/7 下线，5 折仅正式版", tone:"down", src:'<a href="https://cloud.tencent.com/document/product/1823/130055" target="_blank" rel="noopener noreferrer">腾讯云价目</a> · <a href="https://openrouter.ai/tencent/hy4" target="_blank" rel="noopener noreferrer">OR providers</a>'},
     {g:"warn", tag:"折扣到期", m:"腾讯 Hy4 flash", off:"¥0.5 / ¥2（目录价）", ch:"TokenHub 按量 5 折已结束（11/30 12:00）", how:"12/1 起 API 回目录价 ¥0.5 / ¥2、缓存 ¥0.02；11/16 发布、11/18 开源三版权重", price:"¥0.5 / ¥2", unit:"元 / 百万 Token · 目录价", save:"−50% 折扣已到期", win:"WorkBuddy 客户端内限免延期到 12/31（每日额度分配、订阅用户更高、触顶扣积分、繁忙排队）；权重是 Tencent Hy License，商用先读条款", tone:"up", src:'<a href="https://cloud.tencent.com/document/product/1823/130055" target="_blank" rel="noopener noreferrer">腾讯云价目</a> · <a href="https://github.com/Tencent-Hunyuan/Hy4-flash" target="_blank" rel="noopener noreferrer">开源权重</a>'},
     {g:"official", tag:"订阅折扣", m:"DeepSeek V4.1-Flash", off:"$0.15 / $0.60（闲时）", ch:"火山方舟 Coding Plan 约 3.5 折", how:"原 5 折再打 7 折", price:"≈$0.053 / $0.21", save:"约 −65%", win:"折扣窗口延长到 2027-01-31（11/18 文档改口径，原 12/15）；economy 5 折档已转长期；套餐不能接自动化脚本，Agent Plan Small/Medium 首两月 2.5 折到 2027/3/31", tone:"down", src:'<a href="https://console.volcengine.com/ark/region:cn-beijing/docs/agent-plan-personal-model-discount" target="_blank" rel="noopener noreferrer">折扣文档</a> · <a href="https://www.volcengine.com/product/ark" target="_blank" rel="noopener noreferrer">火山方舟</a>'},
     {g:"official", tag:"订阅折扣", m:"Kimi K3.1 Pro", off:"$2.00 / $10.00（官方）", ch:"火山方舟 Agent/Coding Plan 限时五折", how:"新模型上线活动", price:"≈$1.00 / $5.00", save:"约 −50%", win:"2026-10-24 至 2027-01-31 23:59，抵扣系数 5 折 + 可用配额 200%；活动结束恢复原系数；kimi-k2.8-preview 六折与 deepseek-v4.1-flash-economy 五折已转长期", tone:"down", src:'<a href="https://console.volcengine.com/ark/region:cn-beijing/docs/agent-plan-personal-model-discount" target="_blank" rel="noopener noreferrer">折扣文档</a>'},
