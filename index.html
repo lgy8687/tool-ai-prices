@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   priceUpdatedAt: "2026-12-08",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
@@ -677,19 +677,6 @@ const PRICE_DATA = {
    "risk": "目前限 Responses API 后台任务；Fast 2×、Ultrafast 3× 反而更贵；窗口内没跑完的部分按已生成 token 计费，先小批量验证。"
  },
  {
-   "tag": "超低价新模型",
-   "tone": "cut",
-   "big": "1%",
-   "p": "书生·端砚",
-   "m": "书生-S2.1 Flash",
-   "in": "—",
-   "out": "—",
-   "deadline": "2026-12-09",
-   "url": "https://discovery.intern-ai.org.cn/",
-   "desc": "11/16 发布并开源（320B MoE、MIT 权重）：端砚 API 上线价只收对标 GLM-5.3-Flash 的 1%，12/10–12/31 回落到 10%。MLE-bench Lite 90.3 分居参评首位，能读分子 / 光谱 / 蛋白序列并操作科研软件，写代码跑 Agent 也不弱。",
-   "risk": "1% 是按对标模型牌价折算、不是固定单价，实际账单看端砚计费；只到 12/9，之后涨到 10%；科学多模态是强项，通用中文写作未必比 GLM / HY 顺手。"
- },
- {
    "tag": "视频新价",
    "tone": "launch",
    "big": "-34%",
@@ -859,19 +846,6 @@ const PRICE_DATA = {
    "risk": "口径缩水：每日免费额度按用户分配、订阅用户额度更高；触顶后要扣积分才能继续、页面会提示重置时间；资源繁忙时排队；客户端内额度 ≠ 可导出 API Key。"
  },
  {
-   "tag": "编程工具",
-   "tone": "free",
-   "big": "免费",
-   "p": "Devin（Cognition）",
-   "m": "SWE-2.1 Desktop / CLI 免费",
-   "in": "—",
-   "out": "—",
-   "deadline": "2026-12-09",
-   "url": "https://docs.devin.ai/zh/desktop/models",
-   "desc": "自助套餐在 Devin Desktop / CLI 免费用 SWE-2.1 到 12/8（太平洋时间，北京时间 12/9）；上一代 SWE-2 已转 12 月折价档 $0.50/$2.50 每百万（标价 $3/$15，2027/1/1 起回牌价），12 月内赶折价窗口跑重活。",
-   "risk": "免费不含云端会话（Teams 才能免费跑 2 个云会话）；High / Max 档要付费套餐；SWE-2.1 Ultrafast 不参加折价。"
- },
- {
    "tag": "新模型",
    "tone": "launch",
    "big": "-36%",
@@ -985,19 +959,6 @@ const PRICE_DATA = {
    "url": "https://comate.baidu.com/pricing",
    "desc": "官方价格页：旗舰版 Max 档 Auto-Free 模式 50 万 tokens/小时、限时不限量到 12/31；标准版免费注册送 5000 积分、Pro 档常设 15 万 tokens/h 兜底，额度用尽自动切 Auto-Free 续命。",
    "risk": "Auto-Free 是无模型额度时的限速兜底，不是无限量旗舰调用；要跑高级模型另买积分包（积分当月清零）；12/31 后 Max 档恢复限速。"
- },
- {
-   "tag": "身份限定折扣",
-   "tone": "discount",
-   "big": "减44%起",
-   "p": "智谱 × 杭州",
-   "m": "全城 Coding 计划",
-   "in": "—",
-   "out": "—",
-   "deadline": "2026-12-09",
-   "url": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
-   "desc": "官方活动 9/10–12/9：在杭个人购 Coding Plan 季卡减 44%、年卡减 51%（Lite 年卡 ¥1416→¥693.84），上城区企业年卡减 55%、单家上限 100 万；先申请审核再享折扣价，名额先到先得。",
-   "risk": "硬门槛：在杭工作要杭州社保参保证明、学生要杭州高校学信网验证，非杭州不可申请；激活后不退款不转让，季卡年卡二选一。"
  },
  {
    "tag": "限免接口",
