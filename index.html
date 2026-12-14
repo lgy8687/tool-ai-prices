@@ -229,7 +229,7 @@
 
 <main>
   <section id="focus" style="margin-top:0">
-    <p class="focus-hint">免费、限免、折扣、赠额、补贴，凡是能白拿或少花钱的都在这。按到期时间排，过期自动沉底；底部导航可直达各版块。<b>价格表 3 天一核，最近核对 2026-12-11。</b></p>
+    <p class="focus-hint">免费、限免、折扣、赠额、补贴，凡是能白拿或少花钱的都在这。按到期时间排，过期自动沉底；底部导航可直达各版块。<b>价格表 3 天一核，最近核对 2026-12-14。</b></p>
     <div class="grid" id="grid"></div>
   </section>
 
@@ -250,7 +250,7 @@
   </section>
   <section id="cheaper-than-official">
     <h2>哪些主流模型在中转渠道比官方便宜？</h2>
-    <p class="diff-intro">11/5 逐站核对的结论：<b>同一个模型，厂商官方、阿里云百炼、火山方舟、七牛云 AI 广场的刊例价几乎完全一致</b>（Kimi K3.1 Pro ¥13/¥68、GLM-5.3 ¥8/¥28、DeepSeek V4.1 Flash 高峰 ¥2/¥8、闲时 ¥1/¥4，单位元 / 百万 Token）。真正拉开账单的是四种机制：第三方托管端点、官方限时折扣、Batch / 闲时、包月订阅。注意：聚合路由首页显示的是最低端点价，有些甚至是缓存读价或不参与标准路由的端点；本期已逐行打开 providers 列表核对托管方与口径，无法同口径对比的一律不进报价列。下表按这四类分列，价格统一折算美元 / 百万 Token（人民币按 1:7），核对日期 2026-12-11。</p>
+    <p class="diff-intro">11/5 逐站核对的结论：<b>同一个模型，厂商官方、阿里云百炼、火山方舟、七牛云 AI 广场的刊例价几乎完全一致</b>（Kimi K3.1 Pro ¥13/¥68、GLM-5.3 ¥8/¥28、DeepSeek V4.1 Flash 高峰 ¥2/¥8、闲时 ¥1/¥4，单位元 / 百万 Token）。真正拉开账单的是四种机制：第三方托管端点、官方限时折扣、Batch / 闲时、包月订阅。注意：聚合路由首页显示的是最低端点价，有些甚至是缓存读价或不参与标准路由的端点；本期已逐行打开 providers 列表核对托管方与口径，无法同口径对比的一律不进报价列。下表按这四类分列，价格统一折算美元 / 百万 Token（人民币按 1:7），核对日期 2026-12-14。</p>
     <div class="tablewrap">
       <table class="diff-table">
         <thead>
@@ -283,7 +283,7 @@
 <footer>
   数据来源：各厂商官方定价页、OpenRouter 模型渠道报价、七牛云 11/5 八入口横评 ·
   价格随时可能变动，下单前以厂商官网与渠道当期报价为准 · 涨跌标注以上一期价格为基准 ·
-  DeepSeek / xAI 等标注为闲时或短上下文标准价 · 渠道比价为 2026-12-11 公开报价快照，人民币按 1:7 折算，不代表该渠道全部模型 · 本期为第 34 期观察同步（价格表 3 天一核，焦点每日更新） · 上方优惠卡片墙收录本期全部免费 / 限免 / 折扣 / 赠额 / 补贴，按到期日自动倒计时、窗口过期自动沉底；  重复的「活动动态」清单已合并移除，常态档与失效提醒并入渠道比价口径说明
+  DeepSeek / xAI 等标注为闲时或短上下文标准价 · 渠道比价为 2026-12-14 公开报价快照，人民币按 1:7 折算，不代表该渠道全部模型 · 本期为第 35 期观察同步（价格表 3 天一核，焦点每日更新） · 上方优惠卡片墙收录本期全部免费 / 限免 / 折扣 / 赠额 / 补贴，按到期日自动倒计时、窗口过期自动沉底；  重复的「活动动态」清单已合并移除，常态档与失效提醒并入渠道比价口径说明
 </footer>
 
 <script>
@@ -292,8 +292,8 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-12-13",
-  priceUpdatedAt: "2026-12-11",
+  updatedAt: "2026-12-14",
+  priceUpdatedAt: "2026-12-14",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
      tone 配色：free 绿 / discount 橙 / launch 蓝 / cut 紫 / steady 灰。
@@ -1154,22 +1154,60 @@ const PRICE_DATA = {
    "risk": "需注册；限速很低（充值前 1 次/分）、免费额度每天可变、随时可能收口，无官方截止日所以不标到期；第三方网关不是厂商官方，别放重要/批量任务，也别当长期主力；官方条款以 beatapi.io 首页为准。"
  },
  {
-   "tag": "周末福利",
-   "tone": "free",
-   "big": "1亿",
-   "p": "智谱",
-   "m": "ZCode 周末包 GLM-5.4",
+   "tag": "年末折扣",
+   "tone": "discount",
+   "big": "85折",
+   "p": "OfoxAI",
+   "m": "31款GPT+Gemini4 年末85折",
    "in": "—",
    "out": "—",
-   "deadline": "2026-12-14",
-   "url": "https://open.bigmodel.cn/",
-   "desc": "智谱 ZCode 周末包：本轮 1 亿 GLM-5.4 tokens，官方分两轮应用内领取（12/11 21:00 已发第一轮、12/13 00:00 第二轮），限量先到先得，使用窗口到下周一 12/14 09:00 清零。没领到的 12/13 0 点蹲第二轮，先把客户端升到最新版。",
-   "risk": "只在 ZCode 客户端内抵 GLM 系模型、导不出 API Key；限量且名额很快领完；12/14 09:00 硬清零不结转；来源为每日免费模型日报＋聚合源核官方帖，以官方帖和客户端实际显示为准。"
+   "deadline": "2026-12-31",
+   "url": "https://ofox.ai/zh-TW/promo/claude-spring",
+   "desc": "12/1 起 31 款指定 GPT 模型 + Gemini 4 Hydrogen / Argon 文字输入输出 85 折：GPT-6.2 Sol $2/$10→$1.70/$8.50、6.2 Astra $8/$40→$6.80/$34、GPT-6 Luna $0.10/$0.50→$0.085/$0.425；0 平台费、兼容 OpenAI SDK、失败请求不收费。首期 12/15 止，官方页写明 12/16 起同批续到 12/31。",
+   "risk": "第三方转售网关折扣，不是官方降价；只覆盖指定模型的指定文字费率，图像/语音/推理档不在内；下单前在结算页核对实际单价，别把 85 折当长期价。"
+ },
+ {
+   "tag": "限时优惠",
+   "tone": "discount",
+   "big": "3折起",
+   "p": "腾讯云",
+   "m": "Token Plan 个人版 优惠活动1",
+   "in": "—",
+   "out": "—",
+   "deadline": "2026-12-15",
+   "url": "https://cloud.tencent.com/product/tokenplan",
+   "desc": "12/4 00:00–12/15 12:00，1 元兑 20 积分：DeepSeek-V4.1-Flash-1017 3 折、GLM-5.3 4 折、Hy4 5 折、Kimi K3 6 折、Kimi K3.1 Pro 6.5 折、Step 5 5.5 折、GLM-5.4 8 折。重度调用排到 12/15 中午前，过后恢复刊例积分价。",
+   "risk": "本周最紧节点 12/15 12:00 收官，跨活动周期按请求发起时间计价；积分制不是按量美元价，别和官价横比；到期后账单按刊例积分重算。"
+ },
+ {
+   "tag": "公测免费",
+   "tone": "free",
+   "big": "免费体验",
+   "p": "小红书 Dots",
+   "m": "dots3-note-prev",
+   "in": "—",
+   "out": "—",
+   "url": "https://dots.ai/platform/docs",
+   "desc": "小红书 Dots 开放平台 dots3-note-prev 当前免费体验、暂不收费，512K 上下文、兼容两种对话协议，限流 60 次/分、150 万 Token/分钟（按单个 API Key），能直接接自己的代码，长文档可拿来试水。",
+   "risk": "官方只说「恢复收费前提前告知」、没给截止日所以不标到期；免费层普遍要求数据训练 opt-in，敏感/公司内部资料别放上去；限流按单 Key 算，量大要控速。"
+ },
+ {
+   "tag": "新旗舰",
+   "tone": "launch",
+   "big": "3倍额度",
+   "p": "OpenAI",
+   "m": "GPT-6.3 Astra",
+   "in": "8.00",
+   "out": "40.00",
+   "url": "https://openai.com/api/pricing",
+   "desc": "12/11 发布的新旗舰，原生音视频理解 + 最长 24h 持续模式，API 价与上代 6.2 Astra 完全持平（$8/$40、缓存 $0.40）、没涨价；ChatGPT Plus/Pro/Business 用户在 ChatGPT 与 Codex 的 Astra 额度给到 3 倍。重能力任务可直接换 ID 试。",
+   "risk": "单价没降、只是能力升级 + 订阅额度加量，别当省钱选项；单任务约 $4.40 仍属高价档；官方安全框架把网络安全能力评为「关键」，敏感任务留意合规。"
  }
  ],
   items: [
     /* OpenAI */
-    {p:"OpenAI",  m:"GPT-6.2 Astra",      in:"8.00",  out:"40.00", cache:"$0.40", st:"down", focus:true, note:"11/18 发布，比 6 代 Astra 降 20%（$10/$50→$8/$40），单任务成本不到前代 1/3，AA 早期报告第二（仅次于 Fable 5.2）；1.05M 上下文，超 272K 输入长上下文加价 1.5–2 倍；Batch 半价"},
+    {p:"OpenAI",  m:"GPT-6.3 Astra",      in:"8.00",  out:"40.00", cache:"$0.40", st:"new",  focus:true, note:"12/11 发布的新旗舰，价格与 6.2 Astra 完全持平（$8/$40、缓存 $0.40）；首次原生音视频理解 + 最长 24h 持续模式，标准/快速模式速度 +25%，订阅用户 Astra 额度给到 3 倍；单任务约 $4.40、不到 Fable 5.2 的 1/10；价格没涨，重能力任务可直接换 ID"},
+    {p:"OpenAI",  m:"GPT-6.2 Astra",      in:"8.00",  out:"40.00", cache:"$0.40", st:"down", focus:true, note:"11/18 发布，比 6 代 Astra 降 20%（$10/$50→$8/$40），单任务成本不到前代 1/3，AA 早期报告第二（仅次于 Fable 5.2）；1.05M 上下文，超 272K 输入长上下文加价 1.5–2 倍；Batch 半价；12/11 已被同价 6.3 Astra 接棒（能力升级、价不变）"},
     {p:"OpenAI",  m:"GPT-6.2 Sol",        in:"2.00",  out:"10.00", cache:"$0.10", st:"new",  focus:true, note:"11/18 与 6.2 Astra 同发，价格与 6.1 Sol 持平（$2/$10）；定位日常多步任务，早期用户口碑两极，先小批量实测"},
     {p:"OpenAI",  m:"GPT-6 Astra",        in:"10.00", out:"50.00", cache:"$1.00", st:"flat", note:"已被 11/18 的 6.2 Astra 降价 20% 接棒，同任务成本约 1/3"},
     {p:"OpenAI",  m:"GPT-6.1 Sol",        in:"2.00",  out:"10.00", cache:"$0.10", st:"flat", note:"中高质量任务备选，已被 11/18 的 6.2 Sol 同价接棒"},
@@ -1190,7 +1228,7 @@ const PRICE_DATA = {
     {p:"Google",  m:"Gemini 4 Hydrogen",  in:"1.50",  out:"7.50",  cache:"$0.075", st:"new", focus:true, note:"11/12 新发，$1.50/$7.50、1M 上下文、隐式缓存 $0.075；AA 51（默认高思考），免费层可用；AA 实测 xhigh 单任务约 $3.16，别只看单价"},
     {p:"Google",  m:"Gemini 4 Carbon",    in:"4.00",  out:"20.00", cache:"$0.20", st:"up",   focus:true, note:"首发价 $2/$10 已结束，12/1 官方落地 $4/$20、缓存 $0.20，Batch/Flex/Priority 同步翻倍；同级换 Neon（$3/$15）便宜 25%，难题才上 Carbon"},
     {p:"Google",  m:"Gemini 4 Neon",      in:"3.00",  out:"15.00", cache:"$0.15", st:"new",  focus:true, note:"11/18 新发，由 Carbon 改编、插在 Carbon 与 Hydrogen 之间；12/1 Carbon 翻倍后它反而便宜 25%，隐式缓存 $0.15；Batch 价格未公布，先按 Standard 档做预算"},
-    {p:"Google",  m:"Gemini 4 Argon",     in:"4.00",  out:"20.00", cache:"$0.20", st:"up",   focus:true, note:"与 Carbon 同步：11/30 首发价止，12/1 起 $4/$20、缓存 $0.20；12/15 下线倒计时中、旧请求将转 Carbon（$4/$20）计费；同级改走 Neon（$3/$15）或 Batch 半价，脚本尽快改 ID"},
+    {p:"Google",  m:"Gemini 4 Argon",     in:"4.00",  out:"20.00", cache:"$0.20", st:"up",   focus:true, note:"与 Carbon 同步：11/30 首发价止，12/1 起 $4/$20、缓存 $0.20；传近期下线转 Carbon（$4/$20）计费，Google 官方变更日志本轮连接超时未取到确切日、12/14 速报亦未证实，不写死日期；同级可走 Neon（$3/$15）或 Batch 半价，脚本留意迁移"},
     {p:"Google",  m:"Gemini 3.1 Pro",     in:"2.00",  out:"12.00", cache:"$0.20", st:"flat", note:"Preview，>200K 输入加价"},
     {p:"Google",  m:"Gemini 3.8 Flash",   in:"0.75",  out:"3.75",  cache:"$0.075",st:"up",   note:"促销到 12/31，2027/1/1 翻倍；多模态+1M 上下文"},
     {p:"Google",  m:"Gemini 3.1 Flash-Lite",in:"0.25",out:"1.50",  cache:"$0.025",st:"flat", note:"Google 低价档"},
@@ -1227,7 +1265,7 @@ const PRICE_DATA = {
     {p:"阶跃",    m:"Step 5",             in:"0.97",  out:"2.78",  cache:"—",     st:"new",  note:"12/1 正式发布，定价与 Preview 持平（¥7/¥20 每百万），官方称单任务 API 成本较 Preview 降 36%（token 用量更少）；step-5-preview 在 Model Lab 长期免费（并发 1），先免费验证再上正式版"},
     /* Meta */
     {p:"Meta",    m:"Muse Ember",         in:"0.10",  out:"0.50",  cache:"$0.004",st:"new",  focus:true, note:"11/9 新发；AA 36 同分 Haiku，每任务 $0.14 vs $0.41；子任务首选，闭源不可自部署"},
-    {p:"Meta",    m:"Muse Ember 1.1",     in:"0.07",  out:"0.35",  cache:"$0.002",st:"new",  focus:true, note:"12/8 发布，比 1.0 降 30%（$0.10/$0.50→$0.07/$0.35）、缓存降 50% 至 $0.002，取消 200K 以上长文 3 倍税、1M 上下文一口价；AA 约 41 反超 Haiku 5.5；12/15 前全线免费，之后按此价；幻觉率升到 24.2%，仅用于可校验的活"},
+    {p:"Meta",    m:"Muse Ember 1.1",     in:"0.07",  out:"0.35",  cache:"$0.002",st:"new",  focus:true, note:"12/8 发布，比 1.0 降 30%（$0.10/$0.50→$0.07/$0.35）、缓存降 50% 至 $0.002，取消 200K 以上长文 3 倍税、1M 上下文一口价；AA 约 41 反超 Haiku 5.5；全线免费到太平洋 12/15 23:59（北京 12/16 15:59，卡面按北京口径标 12/16），之后按此价；幻觉率升到 24.2%，仅用于可校验的活"},
     {p:"Meta",    m:"Muse Spark 1.3",     in:"0.10",  out:"0.20",  cache:"—",     st:"flat", note:"实验档，数据可能用于训练"},
     /* Mistral */
     {p:"Mistral", m:"Large 4 (Le Chonk)", in:"0.70",  out:"2.10",  cache:"$0.07", st:"down", note:"从 $1.36/$4.18 降回；1T 开源权重；官网三处报价不一致，只认 docs 页"},
