@@ -1154,19 +1154,6 @@ const PRICE_DATA = {
    "risk": "第三方转售网关折扣，不是官方降价；只覆盖指定模型的指定文字费率，图像/语音/推理档不在内；下单前在结算页核对实际单价，别把 85 折当长期价。"
  },
  {
-   "tag": "限时优惠",
-   "tone": "discount",
-   "big": "3折起",
-   "p": "腾讯云",
-   "m": "Token Plan 个人版 优惠活动1",
-   "in": "—",
-   "out": "—",
-   "deadline": "2026-12-15",
-   "url": "https://cloud.tencent.com/product/tokenplan",
-   "desc": "12/4 00:00–12/15 12:00，1 元兑 20 积分：DeepSeek-V4.1-Flash-1017 3 折、GLM-5.3 4 折、Hy4 5 折、Kimi K3 6 折、Kimi K3.1 Pro 6.5 折、Step 5 5.5 折、GLM-5.4 8 折。重度调用排到 12/15 中午前，过后恢复刊例积分价。",
-   "risk": "本周最紧节点 12/15 12:00 收官，跨活动周期按请求发起时间计价；积分制不是按量美元价，别和官价横比；到期后账单按刊例积分重算。"
- },
- {
    "tag": "公测免费",
    "tone": "free",
    "big": "免费体验",
@@ -1187,8 +1174,34 @@ const PRICE_DATA = {
    "in": "8.00",
    "out": "40.00",
    "url": "https://openai.com/api/pricing",
-   "desc": "12/11 发布的新旗舰，原生音视频理解 + 最长 24h 持续模式，API 价与上代 6.2 Astra 完全持平（$8/$40、缓存 $0.40）、没涨价；ChatGPT Plus/Pro/Business 用户在 ChatGPT 与 Codex 的 Astra 额度给到 3 倍。重能力任务可直接换 ID 试。",
-   "risk": "单价没降、只是能力升级 + 订阅额度加量，别当省钱选项；单任务约 $4.40 仍属高价档；官方安全框架把网络安全能力评为「关键」，敏感任务留意合规。"
+   "desc": "12/11 发布的新旗舰，原生音视频理解 + 最长 24h 持续模式，API 价与上代 6.2 Astra 完全持平（$8/$40、缓存 $0.40）、没涨价；ChatGPT Plus/Pro/Business 用户在 ChatGPT 与 Codex 的 Astra 额度给到 3 倍。12/15 官方宣布这 3 倍额度由短期促销转为长期政策（Edu/Enterprise 也覆盖），不是限时福利了。重能力任务可直接换 ID 试。",
+   "risk": "单价没降、只是能力升级 + 订阅额度加量，别当省钱选项；单任务约 $4.40 仍属高价档；3 倍额度是订阅内（ChatGPT/Codex）加量、不含 API 按量；官方安全框架把网络安全能力评为「关键」，敏感任务留意合规。"
+ },
+ {
+   "tag": "新号赠额",
+   "tone": "free",
+   "big": "1亿",
+   "p": "Inception",
+   "m": "Mercury 新账号 1 亿 Token",
+   "in": "—",
+   "out": "—",
+   "deadline": "2026-12-28",
+   "url": "https://docs.inceptionlabs.ai/get-started",
+   "desc": "Inception Labs 给每个新账号 1 亿免费 Token，创建 API Key 即可调用 Mercury 系列（快速推理模型），官方文档标注无需绑卡；适合拿来跑大批文本生成、代码补全试水。",
+   "risk": "官方公告该服务 12/28 结束，是清仓式赠送、用完这波就没了；免费额度别做长期预算；新账号一次性发放、限领 1 次；数据条款以官方为准，私密内容先看清再传。"
+ },
+ {
+   "tag": "订阅赠额",
+   "tone": "free",
+   "big": "1000积分",
+   "p": "Qoder",
+   "m": "QBot 专属 1000 Credits",
+   "in": "—",
+   "out": "—",
+   "deadline": "2026-12-17",
+   "url": "https://docs.qoder.cn/en/events/qbot",
+   "desc": "阿里 Qoder 云端智能体 QBot 限时体验：订阅用户更新到最新版后，头像进权益中心领 1000 QBot 专属 Credits，创建 QBot 发起会话优先消耗这部分额度。领取和使用都到 12/17 23:59。",
+   "risk": "仅订阅用户可领，免费档不在活动范围、企业用户要管理员先启用；专属额度只覆盖 QBot 自身执行的任务，不能抵标准接口账单、不能提现；12/17 就到期，领了尽快用。"
  }
  ],
   items: [
