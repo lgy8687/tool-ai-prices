@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   priceUpdatedAt: "2026-12-14",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
@@ -781,19 +781,6 @@ const PRICE_DATA = {
    "risk": "只适用「积分制」套餐，Token 制不参与；连续包月次月回原价，企业版购买后不可退订；积分消耗按模型 / 思考模式浮动，别只看月费比价。"
  },
  {
-   "tag": "限免",
-   "tone": "free",
-   "big": "限免",
-   "p": "硅基流动",
-   "m": "Xing4.1-Preview",
-   "in": "—",
-   "out": "—",
-   "deadline": "2026-12-15",
-   "url": "https://cloud.siliconflow.cn/",
-   "desc": "中国电信 11/27 上架的新模型，285B 总参、激活 17B、原生 1M 上下文，基于 8192 颗昇腾 910C 训练；11/27–12/15 限免，12/16–12/20 再给 2 折。主打 Agent 与代码，可趁限免白测。",
-   "risk": "限免期短（12/15 止），2 折只有 5 天窗口；硅基流动免费/限免档需实名并充值 1 元激活，额度按账号限；SuperCLUE 96.2/73.3 是官方自测口径，实际效果自己跑一遍再决定要不要续费。"
- },
- {
    "tag": "海外免费",
    "tone": "free",
    "big": "免费",
@@ -946,19 +933,6 @@ const PRICE_DATA = {
    "url": "https://comate.baidu.com/pricing",
    "desc": "官方价格页：旗舰版 Max 档 Auto-Free 模式 50 万 tokens/小时、限时不限量到 12/31；标准版免费注册送 5000 积分、Pro 档常设 15 万 tokens/h 兜底，额度用尽自动切 Auto-Free 续命。",
    "risk": "Auto-Free 是无模型额度时的限速兜底，不是无限量旗舰调用；要跑高级模型另买积分包（积分当月清零）；12/31 后 Max 档恢复限速。"
- },
- {
-   "tag": "限免接口",
-   "tone": "free",
-   "big": "0元限免",
-   "p": "Perplexity",
-   "m": "Orchestrator 双 Flash",
-   "in": "—",
-   "out": "—",
-   "deadline": "2026-12-15",
-   "url": "https://docs.perplexity.ai/docs/agent-api/models",
-   "desc": "Perplexity 把 Orchestrator API 里的 GLM-5.3-Flash 与 DeepSeek V4.1 Flash 输入/输出/缓存读全调到 $0，每组织每模型 100 万 TPM、500 万 TPH，兼容 OpenAI / Anthropic 接口，官方模型页标注到 12/15；GLM 款到期后恢复 $0.15/$0.50。",
-   "risk": "必须先绑卡往 API 余额充过值才解锁（$0 不等于免绑卡，阿勇无海外卡需留意）；缓存读也占 500 万/小时额度；撞限只返 429 不扣费；官方模型表只明确列了 GLM 款的 $0 促销，DeepSeek 款以聚合站口径为准，别当长期免费。"
  },
  {
    "tag": "每月免费",
@@ -1114,19 +1088,6 @@ const PRICE_DATA = {
    "url": "https://www.aipromonow.com/promos/trae-cn-minimax-m4-free-new-users",
    "desc": "北京 12/9 00:00–12/16 23:59 新注册 TRAE 中国版账号，登录桌面端在活动限额内免费用 MiniMax M4（2.74T 参数、原生多模态、1M 上下文）。上一轮 12/6 已结束，这是新开的一轮，错过的可补上。",
    "risk": "仅 aipromonow 单一聚合源、以 TRAE 官方社区公告为准；仅限活动期新注册账号、每账号有使用限额；白天高峰资源紧张可能排队；客户端额度不等于可导出 API Key。"
- },
- {
-   "tag": "新人额度",
-   "tone": "free",
-   "big": "10亿",
-   "p": "天翼云息壤",
-   "m": "星辰 Xing4.1-Preview 10 亿 Token",
-   "in": "—",
-   "out": "—",
-   "deadline": "2026-12-15",
-   "url": "https://www.chinatelecom.com.cn/ct/news/jtxw/169783.html",
-   "desc": "中国电信官方：即日起至 12/15 23:59 登录天翼 AI 开放平台，主账号每人限领 1 张 10 亿 Token 资源包券，0 元核销用于体验 Xing4.1-Preview（285B 总参/17B 激活 MoE、1M 上下文、全国产芯片训练，SuperCLUE 智能体榜并列第三）。PC 端走一遍 999 元资源包下单流程、用券抵扣到 ¥0 即完成核销。",
-   "risk": "每账号限 1 次、仅主账号（子账号不能领）；领券后 10 日内必须 PC 端核销、逾期作废，核销后资源包 30 天有效；核销需实名认证；领了不核销等于没领；券只抵扣 Xing4.1-Preview 一个模型、不是通用余额。"
  } ,
  {
    "tag": "限免接口",
