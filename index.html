@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   priceUpdatedAt: "2026-12-14",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
@@ -1062,32 +1062,6 @@ const PRICE_DATA = {
     "url": "https://www.spdb.com.cn/",
     "desc": "12/8 优惠速报新进：浦发云智版信用卡开卡领 170 元券包 + 最高 30 亿千问算力补贴，活动关窗 12/31。看着数字大，实质是办卡引流的算力权益。",
     "risk": "要开卡才给，券包与「最高 30 亿算力」按活动细则分档、多限客户端内额度，不等于可按量调用的 API Token；补贴口径与各家积分不可横比；12/8 速报单源，以浦发活动页为准。"
-  },
-  {
-    "tag": "限时免费",
-    "tone": "free",
-    "big": "免费一周",
-    "p": "Meta",
-    "m": "Muse Ember 1.1",
-    "in": "$0.07",
-    "out": "$0.35",
-    "deadline": "2026-12-16",
-    "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
-    "desc": "Meta 12/9 发布的最小多模态执行模型，编程智能体指数 46 反超自家旗舰 Muse Wonder（44），单任务成本仅 $0.08。太平洋 12/15 23:59（北京 12/16 15:59）前在 Meta Model API、OpenRouter（meta/muse-ember-1.1:free）、Google Cloud、Cloudflare、Vercel 全线免费用；之后 $0.07/$0.35、缓存读取 $0.002，100 万上下文零加价。",
-    "risk": "免费期按各平台速率限制、额度随时可能调；单次输出上限 512K；FrontierCode 极限算法题仍弱于 Claude Haiku 5.5；限时免费别按 $0 做长期预算。"
-  },
-  {
-    "tag": "新用户限免",
-    "tone": "free",
-    "big": "新客免费",
-    "p": "TRAE 中国版",
-    "m": "MiniMax M4 新用户限免（新一轮）",
-    "in": "—",
-    "out": "—",
-    "deadline": "2026-12-16",
-    "url": "https://forum.trae.cn/t/topic/610660",
-    "desc": "北京 12/9 00:00–12/16 23:59 新注册 TRAE 中国版账号，登录桌面端在活动限额内免费用 MiniMax M4（2.74T 参数、原生多模态、1M 上下文）。上一轮 12/6 已结束，这是新开的一轮，错过的可补上。",
-    "risk": "TRAE 官方社区已确认：仅限 12/9–12/16 新注册账号、每账号有使用限额；白天高峰可能排队；客户端额度不等于可导出 API Key。"
   },
   {
     "tag": "限免接口",
