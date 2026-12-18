@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-18",
   priceUpdatedAt: "2026-12-17",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
@@ -323,7 +323,8 @@ const PRICE_DATA = {
       "out": "—",
       "url": "https://www.amd.com/zh-cn/developer.html",
       "desc": "AMD 中国站 Token Factory 按日送推理额度（pts 计量），北京时间每天 0 点重置：DeepSeek-V4.1-Flash / MiMo-V2.6-Flash 约 105 万 token/日，Qwen3.8-27B / Gemma-4-31B 等约 26 万；OpenAI 兼容接口、每日白拿能接 API，批量任务可天天跑。",
-      "risk": "当日额度不结转；典型限速 30 次/分、8 路并发，实际限额以账户页为准；模型位随目录轮换，接入前先测一条。"
+      "risk": "当日额度不结转；典型限速 30 次/分、8 路并发，实际限额以账户页为准；模型位随目录轮换，接入前先测一条。",
+      "deadline": ""
     },
     {
       "tag": "免费额度",
@@ -829,7 +830,8 @@ const PRICE_DATA = {
       "out": "2.78",
       "url": "https://www.stepfun.com/",
       "desc": "12/1 正式发布，定价与 Preview 持平（¥7 / ¥20 每百万），官方称单任务 API 成本较 Preview 降 36%（token 用量更少，不是单价下调）；step-5-preview 在 Model Lab 长期免费（并发 1），先免费用 preview 验证效果再切正式版。",
-      "risk": "成本降幅来自 token 用量而非单价；免费 preview 限并发 1，别压生产流量。"
+      "risk": "成本降幅来自 token 用量而非单价；免费 preview 限并发 1，别压生产流量。",
+      "deadline": ""
     },
     {
       "tag": "订阅折扣",
@@ -906,7 +908,8 @@ const PRICE_DATA = {
       "out": "—",
       "url": "https://www.aliyun.com/product/bailian",
       "desc": "新用户开通百炼即赠超 7000 万 tokens：每款主流模型各 100 万，覆盖 Qwen、DeepSeek、Kimi 等 70+ 模型，领取后 90 天有效；双 11 限量活动版 11/30 已收，这是常态新人档，随时可领。",
-      "risk": "90 天有效不结转；每款模型各 100 万、别全压一个模型；双 11 专项入口已下线，别再找旧活动页。"
+      "risk": "90 天有效不结转；每款模型各 100 万、别全压一个模型；双 11 专项入口已下线，别再找旧活动页。",
+      "deadline": ""
     },
     {
       "tag": "订阅折扣",
@@ -983,7 +986,8 @@ const PRICE_DATA = {
       "out": "—",
       "url": "https://openrouter.ai/recursive/flint-v1.1:free",
       "desc": "开放权重编程模型 Flint 1.1 在 OpenRouter 免费路由，输入/输出均 $0，262K 上下文、文本输入、强制推理，支持 Chat/Responses/Messages 接口，可先零成本试编码代理。",
-      "risk": "免费路由受速率限制、不保证长期在线；开放权重不等于可无条件商用，先核 LICENSE。"
+      "risk": "免费路由受速率限制、不保证长期在线；开放权重不等于可无条件商用，先核 LICENSE。",
+      "deadline": ""
     },
     {
       "tag": "闲时折扣",
@@ -1060,7 +1064,8 @@ const PRICE_DATA = {
       "out": "—",
       "url": "https://beatapi.io/",
       "desc": "第三方聚合网关（OpenAI 兼容），首页挂三款模型限时免费：DeepSeek V4.1 Flash、GLM-5.3-Flash、HY4 Flash。注册即有：首次充值前每账号每分钟 1 次成功请求，充值后升到每分钟 10 次；充值不会把模型切成付费。12/10 新上线的 provider，聚合情报站多源核验，12/12 复查仍在。",
-      "risk": "需注册；限速很低（充值前 1 次/分）、免费额度每天可变、随时可能收口，无官方截止日所以不标到期；第三方网关不是厂商官方，别放重要/批量任务，也别当长期主力；官方条款以 beatapi.io 首页为准。"
+      "risk": "需注册；限速很低（充值前 1 次/分）、免费额度每天可变、随时可能收口，无官方截止日所以不标到期；第三方网关不是厂商官方，别放重要/批量任务，也别当长期主力；官方条款以 beatapi.io 首页为准。",
+      "deadline": ""
     },
     {
       "tag": "年末折扣",
@@ -1085,7 +1090,8 @@ const PRICE_DATA = {
       "out": "—",
       "url": "https://dots.ai/platform/docs",
       "desc": "小红书 Dots 开放平台 dots3-note-prev 当前免费体验、暂不收费，512K 上下文、兼容两种对话协议，限流 60 次/分、150 万 Token/分钟（按单个 API Key），能直接接自己的代码，长文档可拿来试水。",
-      "risk": "官方只说「恢复收费前提前告知」、没给截止日所以不标到期；免费层普遍要求数据训练 opt-in，敏感/公司内部资料别放上去；限流按单 Key 算，量大要控速。"
+      "risk": "官方只说「恢复收费前提前告知」、没给截止日所以不标到期；免费层普遍要求数据训练 opt-in，敏感/公司内部资料别放上去；限流按单 Key 算，量大要控速。",
+      "deadline": ""
     },
     {
       "tag": "新旗舰",
@@ -1097,7 +1103,8 @@ const PRICE_DATA = {
       "out": "40.00",
       "url": "https://openai.com/api/pricing",
       "desc": "12/11 发布的新旗舰，原生音视频理解 + 最长 24h 持续模式，API 价与上代 6.2 Astra 完全持平（$8/$40、缓存 $0.40）、没涨价；ChatGPT Plus/Pro/Business 用户在 ChatGPT 与 Codex 的 Astra 额度给到 3 倍。12/15 官方宣布这 3 倍额度由短期促销转为长期政策（Edu/Enterprise 也覆盖），不是限时福利了。重能力任务可直接换 ID 试。",
-      "risk": "单价没降、只是能力升级 + 订阅额度加量，别当省钱选项；单任务约 $4.40 仍属高价档；3 倍额度是订阅内（ChatGPT/Codex）加量、不含 API 按量；官方安全框架把网络安全能力评为「关键」，敏感任务留意合规。"
+      "risk": "单价没降、只是能力升级 + 订阅额度加量，别当省钱选项；单任务约 $4.40 仍属高价档；3 倍额度是订阅内（ChatGPT/Codex）加量、不含 API 按量；官方安全框架把网络安全能力评为「关键」，敏感任务留意合规。",
+      "deadline": ""
     },
     {
       "tag": "新号赠额",
@@ -1213,8 +1220,8 @@ const PRICE_DATA = {
       "out": "—",
       "deadline": "",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-model",
-      "desc": "华为官方文档确认：DevEco Code 登录后即可用内置 GLM-5.1 / GLM-5.3，单账号默认 50 次/分钟，无需额外 Key；社区实测列表另出现 DeepSeek-V4.1-Flash。",
-      "risk": "只能在 DevEco Code 客户端内用，导不出 API Key；“每天 5 亿 Token”是社区口径、官方未承诺，以账号页面为准；官网模型清单更新滞后。"
+      "desc": "华为官方文档仍列 GLM-5.1 / GLM-5.3，登录后无需额外 Key、默认 50 次/分钟；社区实测另有 DeepSeek-V4.1-Flash。12/18 有实时监测称 GLM-5.3 已退出，但官方文档未同步，先用 /models 核实账号实际可选模型。",
+      "risk": "只能在 DevEco Code 客户端内用，导不出 API Key；“每天 5 亿 Token”是社区口径、官方未承诺；GLM 是否仍可用存在口径冲突，不要按旧清单硬接。"
     },
     {
       "tag": "新号赠额",
@@ -1265,8 +1272,112 @@ const PRICE_DATA = {
       "out": "—",
       "deadline": "",
       "url": "https://www.aliyun.com/notice/118983",
-      "desc": "12/18 00:00 起，DeepSeek 全系在百炼的闲时从每天 22:00–8:00 扩为工作日 0–9、12–14、18–24 及周末全天；峰谷单价不变，按量 API 与 Token Plan 都适用，无需改代码。",
+      "desc": "12/18 00:00 已正式生效：DeepSeek 全系在百炼的闲时从每天 22:00–8:00 扩为工作日 0–9、12–14、18–24 及周末全天；峰谷单价不变，按量 API 与 Token Plan 都适用，无需改代码。",
       "risk": "不是模型降价，而是可享半价的时段变多；工作日 9–12、14–18 仍走高峰，实时任务别硬等。"
+    },
+    {
+      "tag": "开源新模型",
+      "tone": "launch",
+      "big": "开源新低价",
+      "p": "Mistral",
+      "m": "Mistral 5 Nano / Flash",
+      "in": "0.105 / 0.21",
+      "out": "0.30 / 0.60",
+      "deadline": "",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "desc": "12/17 发布预览版：Nano 95B/激活 7B，单张 Hopper GPU 可跑；Flash 422B/激活 24B，AA 40.4。API 预览价 Nano $0.105/$0.30、Flash $0.21/$0.60，缓存读 $0.0125/$0.025。",
+      "risk": "仍是 preview，价格与能力未定型；Mistral Ecosystem Open-Weight 5 是修改版 MIT，模型托管/大公司商用先读许可；先小批量实测再接入。"
+    },
+    {
+      "tag": "图像新价",
+      "tone": "cut",
+      "big": "2K图2毛",
+      "p": "腾讯混元",
+      "m": "Hy Image3.5",
+      "in": "—",
+      "out": "—",
+      "deadline": "",
+      "url": "https://cloud.tencent.com/tokenhub/hy-image-v3.5",
+      "desc": "12/17 正式版上线 TokenHub：2K 图 0.20 元/张、只对输出图片收费；支持透明背景、组图生成、视觉指代与多轮编辑，单次最多 5 张参考图。",
+      "risk": "模型页按 10 元/百万 tokens 计费，0.20 元/张是官方折算口径；不是免费，输入参考图不收费；默认并发 5，批量任务要控速。"
+    },
+    {
+      "tag": "每月免费",
+      "tone": "free",
+      "big": "$50/月",
+      "p": "Rime",
+      "m": "Prism / Mist v3 / Coda v2 / STT",
+      "in": "—",
+      "out": "—",
+      "deadline": "",
+      "url": "https://www.rime.ai/pricing",
+      "desc": "官方定价页确认每个账号每月送 $50 用量，覆盖 Prism、Mist v3、Coda v2 与 Rime STT，无需绑卡；按月刷新、不结转。",
+      "risk": "免费档限评估与开发，不能提交来电录音、健康信息或第三方个人数据；部分数据可能用于训练；不支持中文，超额须绑卡转 Flex。"
+    },
+    {
+      "tag": "每月免费",
+      "tone": "free",
+      "big": "$2.5/月",
+      "p": "LiveKit",
+      "m": "Build 免费档推理额度",
+      "in": "—",
+      "out": "—",
+      "deadline": "",
+      "url": "https://livekit.com/pricing/inference",
+      "desc": "LiveKit Cloud Build 免费档每月含 $2.50 Inference credits，可调 LLM、STT、TTS 与实时模型，5 路并发；无需信用卡，额度用完新请求返回 429、不会自动扣费。",
+      "risk": "每月重置不结转；$2.50 是额度不是固定分钟数，换贵模型后可用时长明显缩短；语音 Agent 还要算托管与电话费用。"
+    },
+    {
+      "tag": "语音限免",
+      "tone": "free",
+      "big": "三款限免",
+      "p": "小米 MiMo",
+      "m": "V2.5 TTS / VoiceClone / VoiceDesign",
+      "in": "—",
+      "out": "—",
+      "deadline": "",
+      "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "desc": "小米官方按量定价页仍标三款 V2.5 TTS 限时免费：标准音色、声音克隆、音色设计；创建普通 API Key 即可调用，每款约 100 RPM / 1000 万 TPM。",
+      "risk": "官方未给截止日，随时可能转计费；ASR 是 ¥0.5/小时，不在免费范围；声音克隆需自有合法音频授权。"
+    },
+    {
+      "tag": "视觉限免",
+      "tone": "free",
+      "big": "0积分",
+      "p": "MOSS",
+      "m": "MOSS-VL 1.0 / Realtime",
+      "in": "—",
+      "out": "—",
+      "deadline": "",
+      "url": "https://www.moss.cn/",
+      "desc": "MOSS 官方模型文档标两款 Beta 视觉模型限时免费、0 积分：MOSS-VL-1.0 支持图片/视频理解，Realtime 版用 WebSocket 连续看画面；共享上限约 70 RPM / 3 万次每天。",
+      "risk": "官方未公布截止日；VL 走 Responses、Realtime 走 WebSocket，不是所有 Chat Completions 客户端都能直接接；实时版仅 1 路并发。"
+    },
+    {
+      "tag": "限时折扣",
+      "tone": "discount",
+      "big": "2折",
+      "p": "硅基流动",
+      "m": "Xing4.1-Preview",
+      "in": "—",
+      "out": "—",
+      "deadline": "2026-12-20",
+      "url": "https://siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
+      "desc": "官方公告：Xing4.1-Preview 的免费期已于 12/15 结束，12/16–12/20 转为限时 2 折；285B/激活 17B、1M 上下文，仍适合长文档与 Agent 任务。",
+      "risk": "现在不是免费，是付两成；2 折后具体单价以模型页为准，12/20 后恢复常规价；第三方资讯曾误写 8 折，以官方 2 折为准。"
+    },
+    {
+      "tag": "订阅折扣",
+      "tone": "discount",
+      "big": "8折",
+      "p": "火山方舟",
+      "m": "Agent Plan · MiniMax M4",
+      "in": "—",
+      "out": "—",
+      "deadline": "2026-12-21",
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/docs/ark/agent-plan-personal-model-discount?lang=zh",
+      "desc": "官方折扣文档：12/8–12/21，Agent/Coding Plan 个人版调用 MiniMax M4，输入/输出抵扣系数由 2 降至 1.6，等于套餐额度少扣 20%。",
+      "risk": "仅套餐内 AFP 抵扣，不是按量 API 降价；Coding Plan 是否覆盖以控制台为准；12/21 23:59 结束，别把 8 折当长期价。"
     }
   ],
   items: [
