@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-19",
   priceUpdatedAt: "2026-12-17",
   /* 本期焦点 —— 每期只改这一块。
      方案 D：模型名是主角，big 是跟在下面的事件横条大字（免费 / 1亿每日 / 4 折 / -20%），不是报价。
@@ -1220,8 +1220,8 @@ const PRICE_DATA = {
       "out": "—",
       "deadline": "",
       "url": "https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-model",
-      "desc": "华为官方文档仍列 GLM-5.1 / GLM-5.3，登录后无需额外 Key、默认 50 次/分钟；社区实测另有 DeepSeek-V4.1-Flash。12/18 有实时监测称 GLM-5.3 已退出，但官方文档未同步，先用 /models 核实账号实际可选模型。",
-      "risk": "只能在 DevEco Code 客户端内用，导不出 API Key；“每天 5 亿 Token”是社区口径、官方未承诺；GLM 是否仍可用存在口径冲突，不要按旧清单硬接。"
+      "desc": "华为官方文档仍列 GLM-5.1 / GLM-5.3，登录后无需额外 Key、默认 50 次/分钟；社区实测另有 DeepSeek-V4.1-Flash。12/19 多源复核：华为官方文档仍列 GLM-5.1/GLM-5.3，开发者实测内置通道 GLM-5.3 + DeepSeek-V4.1-Flash-1017 双模型仍在，此前退出传闻为单源监测口径、不成立；以登录后 /models 实时列表为准。",
+      "risk": "只能在 DevEco Code 客户端内用，导不出 API Key；“每天 5 亿 Token”是社区口径、官方未承诺；GLM/DeepSeek 双模型今日实测仍在，但仍以登录后 /models 列表为准。"
     },
     {
       "tag": "新号赠额",
@@ -1378,6 +1378,58 @@ const PRICE_DATA = {
       "url": "https://console.volcengine.com/ark/region:cn-beijing/docs/ark/agent-plan-personal-model-discount?lang=zh",
       "desc": "官方折扣文档：12/8–12/21，Agent/Coding Plan 个人版调用 MiniMax M4，输入/输出抵扣系数由 2 降至 1.6，等于套餐额度少扣 20%。",
       "risk": "仅套餐内 AFP 抵扣，不是按量 API 降价；Coding Plan 是否覆盖以控制台为准；12/21 23:59 结束，别把 8 折当长期价。"
+    },
+    {
+      "tag": "每日免费",
+      "tone": "free",
+      "big": "500万/日",
+      "p": "美团 LongCat",
+      "m": "LongCat-2.6-Flash-Preview",
+      "in": "—",
+      "out": "—",
+      "deadline": "",
+      "url": "https://longcat.ai/platform/docs/ChangeLog.html",
+      "desc": "12/19 新上的预览模型，兼容 Claude Code / Codex / Hermes。此前在 LongCat 下过订单的老用户每天白拿 500 万 tokens，00:00 重置不结转、缓存命中不计用量；现有 token 套餐调用它按 0.5 倍计费。",
+      "risk": "只对下过单的老用户，新号没有；每日额度不结转；预览模型能力/额度可能调整，官方未公布截止日，以平台公告为准。"
+    },
+    {
+      "tag": "免费层",
+      "tone": "launch",
+      "big": "免费层",
+      "p": "Google",
+      "m": "Gemini 4 Helium",
+      "in": "1.50",
+      "out": "7.50",
+      "deadline": "",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "desc": "12/18–19 发布的 Flash 级新模型，接棒 Hydrogen，1M 上下文；默认思考档输出 token 少 40%+、medium 档编程成本降 20–30%，价与 Hydrogen 持平 $1.50/$7.50。Gemini App 免费用户经自动选模型可用，API 免费层也可用。",
+      "risk": "免费层有速率限制、提示词可能被用于改进产品；$1.50/$7.50 是按量价、免费层不等于无限；缓存隐含 95% 折扣 $0.075。"
+    },
+    {
+      "tag": "周末福利",
+      "tone": "free",
+      "big": "1亿",
+      "p": "智谱 ZCode",
+      "m": "Weekend Build 第二批 GLM-5.4",
+      "in": "—",
+      "out": "—",
+      "deadline": "2026-12-21",
+      "url": "https://www.aipromonow.com/en/promos/zcode-weekend-build-glm54-1e8-dec21-2026",
+      "desc": "第二批 12/20 00:00（北京时间）开抢，官方 ZCode 桌面端登录领 1 亿 GLM-5.4 tokens；两批每账号+设备合计仅 1 次，切 Start Plan 选 GLM-5.4。",
+      "risk": "仅客户端内抵 GLM、限量领完即止；Token 12/21 09:00 清零不结转；社区反馈第一批多数已领完，第二批能否抢到以客户端实际为准。"
+    },
+    {
+      "tag": "限免补偿",
+      "tone": "free",
+      "big": "免费不限量",
+      "p": "xKiro",
+      "m": "DeepSeek/GLM/MiniMax 三 Flash",
+      "in": "—",
+      "out": "—",
+      "deadline": "2026-12-20",
+      "url": "https://xkiro.com/deals/xkiro-unlimited-free-models-7-extra-days-december-2026",
+      "desc": "xKiro 服务中断致歉补偿：DeepSeek V4.1 Flash / GLM 5.3 Flash / MiniMax M3.1 Flash 三个模型设为 *-free 即免费不限量，另所有有效套餐 +7 天。截止 12/20 00:59（北京时间）。",
+      "risk": "第三方网关、非官方直连，常规速率限制仍适用；只到 12/20 00:59，之后恢复常规费率；别放重要任务。"
     }
   ],
   items: [
