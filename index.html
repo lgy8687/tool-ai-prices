@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "priceUpdatedAt": "2026-12-20",
   "focusItems": [
     {
@@ -1115,19 +1115,6 @@ const PRICE_DATA = {
       "risk": "官方公告该服务 12/28 结束，是清仓式赠送、用完这波就没了；免费额度别做长期预算；新账号一次性发放、限领 1 次；数据条款以官方为准，私密内容先看清再传。"
     },
     {
-      "tag": "实时语音限免",
-      "tone": "free",
-      "big": "免费至12/20",
-      "p": "模思智能 MOSS",
-      "m": "MOSS-Live 1.1",
-      "in": "—",
-      "out": "—",
-      "deadline": "2026-12-20",
-      "url": "https://www.moss.cn/",
-      "desc": "12/14–12/20 全双工实时音视频 API 向开发者限时免费，WebSocket 接入 moss-live-1.1；支持语义打断、多人对话、Standby 待机和实时视觉，适合车载、硬件、语音 Agent。",
-      "risk": "按语音/视频分钟与实时会话计价，不能和文本 token 单价横比；12/20 后结束，官方称将推月度 Token Plan；生产接入先测延迟、并发与弱网。"
-    },
-    {
       "tag": "视觉模型限免",
       "tone": "free",
       "big": "限时免费",
@@ -1232,19 +1219,6 @@ const PRICE_DATA = {
       "risk": "$10 是限量 API credits、不是现金；性能与成本数据多为厂商自测，Windows 版尚未支持；先领额度做真实代码库测试再决定迁移。"
     },
     {
-      "tag": "本地免费",
-      "tone": "free",
-      "big": "10亿/日",
-      "p": "福州鼓楼",
-      "m": "双十二词元公共服务平台",
-      "in": "—",
-      "out": "—",
-      "deadline": "2026-12-20",
-      "url": "https://token.molispark.cn/double-12",
-      "desc": "12/7–12/20：所有用户共享每日 10 亿 Token 免费池（鼓楼区政府官网口径），登录领个人 API Key，可调 gulou-deepseek-v4.1-flash-1017 / 1214；新人注册再领 1000 万，企业认证加 2000 万。阿勇在福州，适合先拿本地额度做验证。纠正上期：之前 big 写「30亿/日」与官方页不符，按官方口径改回 10 亿/日。",
-      "risk": "共享池用完即止、不自动扣钱包；直播稿曾写「每日 15 亿」、官方政府页写「十亿」，以官网为准；指定模型与 Key 仅限该平台，每日 0 点重置不结转，别把充值赠送与免费池混算。"
-    },
-    {
       "tag": "新模型",
       "tone": "launch",
       "big": "限时体验",
@@ -1347,19 +1321,6 @@ const PRICE_DATA = {
       "url": "https://www.moss.cn/",
       "desc": "MOSS 官方模型文档标两款 Beta 视觉模型限时免费、0 积分：MOSS-VL-1.0 支持图片/视频理解，Realtime 版用 WebSocket 连续看画面；共享上限约 70 RPM / 3 万次每天。",
       "risk": "官方未公布截止日；VL 走 Responses、Realtime 走 WebSocket，不是所有 Chat Completions 客户端都能直接接；实时版仅 1 路并发。"
-    },
-    {
-      "tag": "限时折扣",
-      "tone": "discount",
-      "big": "2折",
-      "p": "硅基流动",
-      "m": "Xing4.1-Preview",
-      "in": "—",
-      "out": "—",
-      "deadline": "2026-12-20",
-      "url": "https://siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
-      "desc": "官方公告：Xing4.1-Preview 的免费期已于 12/15 结束，12/16–12/20 转为限时 2 折；285B/激活 17B、1M 上下文，仍适合长文档与 Agent 任务。",
-      "risk": "现在不是免费，是付两成；2 折后具体单价以模型页为准，12/20 后恢复常规价；第三方资讯曾误写 8 折，以官方 2 折为准。"
     },
     {
       "tag": "订阅折扣",
