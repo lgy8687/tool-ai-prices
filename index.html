@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "priceUpdatedAt": "2026-12-20",
   "focusItems": [
     {
@@ -762,19 +762,6 @@ const PRICE_DATA = {
       "url": "https://www.zhipuai.cn/zh/research/164",
       "desc": "11/23 起 GLM-5.4 向 GLM Coding Plan 全量用户开放，同步上线 ZCode / Trae / WorkBuddy / Qoder：V2 / V3 / 团队版额度提到 1.5 倍（Lite 1 万→1.5 万、Pro 6 万→9 万、Max 14 万→21 万积分），20 万上下文、最大输出 6.4 万，加量不加价。",
       "risk": "API 尚未开放、待安全评估，现在只能用订阅 + 客户端；Loop 架构容易进「长时间思考」，简单任务也可能多烧额度，别把加量当纯白送；权重计划开源不等于现在能本地跑。"
-    },
-    {
-      "tag": "订阅折扣",
-      "tone": "discount",
-      "big": "5折",
-      "p": "百度千帆",
-      "m": "Token Plan 双十二",
-      "in": "—",
-      "out": "—",
-      "deadline": "2026-12-21",
-      "url": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
-      "desc": "官方文档确认 11/23 23:59–12/21 23:59：积分制新客首购 5 折（Mini ¥4.9/1400 分、Lite ¥19.9/1.15 万、新开 Standard ¥49.9/2.2 万、Pro ¥99.9/4.5 万、Max ¥299.9/16.5 万，后三档首月另加赠 8–12%），老客首次续费 6 折（Standard / Pro 降 30.1%）。",
-      "risk": "只适用「积分制」套餐，Token 制不参与；连续包月次月回原价，企业版购买后不可退订；积分消耗按模型 / 思考模式浮动，别只看月费比价。"
     },
     {
       "tag": "海外免费",
@@ -1323,19 +1310,6 @@ const PRICE_DATA = {
       "risk": "官方未公布截止日；VL 走 Responses、Realtime 走 WebSocket，不是所有 Chat Completions 客户端都能直接接；实时版仅 1 路并发。"
     },
     {
-      "tag": "订阅折扣",
-      "tone": "discount",
-      "big": "8折",
-      "p": "火山方舟",
-      "m": "Agent Plan · MiniMax M4",
-      "in": "—",
-      "out": "—",
-      "deadline": "2026-12-21",
-      "url": "https://console.volcengine.com/ark/region:cn-beijing/docs/ark/agent-plan-personal-model-discount?lang=zh",
-      "desc": "官方折扣文档：12/8–12/21，Agent/Coding Plan 个人版调用 MiniMax M4，输入/输出抵扣系数由 2 降至 1.6，等于套餐额度少扣 20%。",
-      "risk": "仅套餐内 AFP 抵扣，不是按量 API 降价；Coding Plan 是否覆盖以控制台为准；12/21 23:59 结束，别把 8 折当长期价。"
-    },
-    {
       "tag": "每日免费",
       "tone": "free",
       "big": "500万/日",
@@ -1412,19 +1386,6 @@ const PRICE_DATA = {
       "desc": "12/10–2027/1/8，支持地区且已启用 Duet 的 Pro/Max/Ultra 或付费 Team 成员每周自动到账 $500；打开 Duet 后开始，设置 > 使用情况可查余额。",
       "risk": "仅 Duet 内使用，不是通用 API 余额；不含 Duet 启动的 Claude Code、Cowork、快速模式；24 小时可能限 $75，每周重置清零；11/23 旧优惠用户不叠加。",
       "deadline": "2027-01-09"
-    },
-    {
-      "tag": "客户端限免",
-      "tone": "free",
-      "big": "最后1天",
-      "p": "Kilo",
-      "m": "Solar Mini 4.5 免费周",
-      "in": "—",
-      "out": "—",
-      "url": "https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for",
-      "desc": "Kilo 官方公告：12/14–12/21 在 Kilo Gateway 选择 upstage/solar-mini-4-5 免费版，Desktop、VS Code、JetBrains 与 CLI 均可零成本跑编程 Agent。",
-      "risk": "免费窗口今天结束，之后恢复付费；Kilo 第三方网关不等于 Upstage 官方免费，先确认模型选择器显示免费；限速以账号为准。",
-      "deadline": "2026-12-21"
     },
     {
       "tag": "套餐折扣",
