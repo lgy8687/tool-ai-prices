@@ -517,17 +517,17 @@ const PRICE_DATA = {
       "risk": "按月清零不结转；真实消耗取决于缓存命中率，测试期规则随时调整。"
     },
     {
-      "tag": "海外补贴",
+      "tag": "订阅返额度",
       "tone": "cut",
-      "big": "$500",
-      "p": "OpenAI / Anthropic",
-      "m": "订阅返 API 额度",
+      "big": "最高$500",
+      "p": "OpenAI",
+      "m": "ChatGPT Pro / Business 返 API 额度",
       "in": "—",
       "out": "—",
       "deadline": "",
-      "url": "https://www.anthropic.com/pricing",
-      "desc": "ChatGPT Pro / Business、Claude Max / Ultra / Team 每月返最高 $500 API 额度，订阅满 7 天手动绑定组织即可。",
-      "risk": "当月不结转；Plus / Pro / Enterprise / Edu 不含，Codex 走 API Key 的不在覆盖范围。"
+      "url": "https://help.openai.com/zh-hans-cn/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+      "desc": "官方帮助中心确认：Pro 100/200/500 每账单月返 $100/$200/$500；Business 标准席位每席 $20、高级席每席 $100，工作空间合计每月最多 $500。订阅生效满 7 天并手动关联 API 组织后领取。",
+      "risk": "仅 Pro 与 Business，Plus/Enterprise/Edu 不含；不是 ChatGPT 或 Codex 用量，额度只进一个关联 API 组织；ChatGPT 与 API 仍独立计费。"
     },
     {
       "tag": "按量折扣",
@@ -1362,19 +1362,6 @@ const PRICE_DATA = {
       "risk": "免费层有速率限制、提示词可能被用于改进产品；$1.50/$7.50 是按量价、免费层不等于无限；缓存隐含 95% 折扣 $0.075。"
     },
     {
-      "tag": "周末福利",
-      "tone": "free",
-      "big": "1亿",
-      "p": "智谱 ZCode",
-      "m": "Weekend Build 第二批 GLM-5.4",
-      "in": "—",
-      "out": "—",
-      "deadline": "2026-12-21",
-      "url": "https://www.aipromonow.com/en/promos/zcode-weekend-build-glm54-1e8-dec21-2026",
-      "desc": "第二批 12/20 00:00（北京时间）开抢，官方 ZCode 桌面端登录领 1 亿 GLM-5.4 tokens；两批每账号+设备合计仅 1 次，切 Start Plan 选 GLM-5.4。",
-      "risk": "仅客户端内抵 GLM、限量领完即止；Token 12/21 09:00 清零不结转；社区反馈第一批多数已领完，第二批能否抢到以客户端实际为准。"
-    },
-    {
       "tag": "注册赠送",
       "tone": "launch",
       "big": "$100额度",
@@ -1412,6 +1399,84 @@ const PRICE_DATA = {
       "url": "https://www.articul8.ai/",
       "desc": "免绑卡、免订阅送 10 亿 Bivia tokens（Perq 免费额度目录 12/17 核实）；Bivia 是 Articul8 的企业级行业模型，适合想白拿大额度的场景试用。",
       "risk": "第三方聚合目录核实、额度较大，领前回官方页确认仍有效与调用门槛；企业模型通常限定场景，别当通用聊天模型用。"
+    },
+    {
+      "tag": "订阅返额度",
+      "tone": "discount",
+      "big": "$500/周",
+      "p": "Anthropic",
+      "m": "Claude Duet 12 月促销",
+      "in": "—",
+      "out": "—",
+      "url": "https://support.claude.com/zh-CN/articles/18709048-claude-duet-%E4%BF%83%E9%94%80%E9%A2%9D%E5%BA%A6-12%E6%9C%88%E4%BC%98%E6%83%A0",
+      "desc": "12/10–2027/1/8，支持地区且已启用 Duet 的 Pro/Max/Ultra 或付费 Team 成员每周自动到账 $500；打开 Duet 后开始，设置 > 使用情况可查余额。",
+      "risk": "仅 Duet 内使用，不是通用 API 余额；不含 Duet 启动的 Claude Code、Cowork、快速模式；24 小时可能限 $75，每周重置清零；11/23 旧优惠用户不叠加。",
+      "deadline": "2027-01-09"
+    },
+    {
+      "tag": "客户端限免",
+      "tone": "free",
+      "big": "最后1天",
+      "p": "Kilo",
+      "m": "Solar Mini 4.5 免费周",
+      "in": "—",
+      "out": "—",
+      "url": "https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for",
+      "desc": "Kilo 官方公告：12/14–12/21 在 Kilo Gateway 选择 upstage/solar-mini-4-5 免费版，Desktop、VS Code、JetBrains 与 CLI 均可零成本跑编程 Agent。",
+      "risk": "免费窗口今天结束，之后恢复付费；Kilo 第三方网关不等于 Upstage 官方免费，先确认模型选择器显示免费；限速以账号为准。",
+      "deadline": "2026-12-21"
+    },
+    {
+      "tag": "套餐折扣",
+      "tone": "discount",
+      "big": "再享6折",
+      "p": "火山方舟",
+      "m": "DeepSeek V4.1 Flash 抵扣加码",
+      "in": "—",
+      "out": "—",
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/docs/ark/agent-plan-personal-model-discount?lang=zh",
+      "desc": "官方折扣表：11/25 起至 2027/1/31，V4.1 Flash 活动抵扣系数 0.75，即在原 5 折基础上再享 6 折；长期档系数 1.25。",
+      "risk": "仅 Agent/Coding Plan 个人版套餐抵扣，不是按量 API 降价；活动到期自动恢复原规则。",
+      "deadline": "2027-01-31"
+    },
+    {
+      "tag": "套餐折扣",
+      "tone": "discount",
+      "big": "3折",
+      "p": "火山方舟",
+      "m": "DeepSeek V4.1 Flash 1214",
+      "in": "—",
+      "out": "—",
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/docs/ark/agent-plan-personal-model-discount?lang=zh",
+      "desc": "官方折扣表：12/15 起至 2027/1/31，新模型活动抵扣系数 0.75，即在原 2.5 系数基础上享 3 折；长期档系数 1.25。",
+      "risk": "仅 Agent/Coding Plan 个人版套餐 AFP 抵扣，不能当作通用 API 单价；结束后恢复长期档。",
+      "deadline": "2027-01-31"
+    },
+    {
+      "tag": "套餐折扣",
+      "tone": "discount",
+      "big": "8折",
+      "p": "火山方舟",
+      "m": "GLM-5.4 抵扣延期",
+      "in": "—",
+      "out": "—",
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/docs/ark/agent-plan-personal-model-discount?lang=zh",
+      "desc": "官方折扣表：Coding/Agent Plan 个人版 GLM-5.4 活动抵扣系数 3.6，已延期至 2027/1/31；与 Agent Plan 8 折窗口相当。",
+      "risk": "套餐积分/额度口径，不是按量官降；Coding Plan 与 Agent Plan 细则不同，以控制台显示为准。",
+      "deadline": "2027-01-31"
+    },
+    {
+      "tag": "套餐折扣",
+      "tone": "discount",
+      "big": "5折",
+      "p": "火山方舟",
+      "m": "Kimi K3.1 Pro 半价延期",
+      "in": "—",
+      "out": "—",
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/docs/ark/agent-plan-personal-model-discount?lang=zh",
+      "desc": "官方折扣表：10/24 起至 2027/1/31，Agent/Coding Plan 个人版抵扣系数在现有基础上享 5 折，可用配额提升至 200%。",
+      "risk": "只限套餐内，不等于开放平台 API 半价；配额按套餐规则，到期恢复原抵扣。",
+      "deadline": "2027-01-31"
     }
   ],
   "items": [
