@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "priceUpdatedAt": "2026-12-23",
   "focusItems": [
     {
@@ -823,10 +823,10 @@ const PRICE_DATA = {
       "m": "GLM-5.3-Flash Coding Plan 五折",
       "in": "—",
       "out": "—",
-      "deadline": "2026-12-24",
-      "url": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash",
-      "desc": "11/24–12/24 Coding Plan 内 GLM-5.3-Flash 按原抵扣系数 5 折结算，每万 token 输入 1.15 / 缓存 0.28 / 输出 4 积分（原 2.3 / 0.56 / 8）；工作日非高峰与周末还能按 50% 扣积分。",
-      "risk": "仅 Coding Plan 套餐内抵扣，不是 API 按量降价；12/24 恢复常规系数，官方未写具体时刻，别按五折做长期预算。"
+      "deadline": "2027-01-31",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+      "desc": "11/24–2027/1/31 Coding Plan 内 GLM-5.3-Flash 按原抵扣系数 5 折结算，每万 token 输入 1.15 / 缓存 0.28 / 输出 4 积分（原 2.3 / 0.56 / 8）；工作日非高峰与周末还能按 50% 扣积分。12/24 官方套餐概览已确认延期，旧模型页仍写 12/24 属文档滞后。",
+      "risk": "仅 Coding Plan 套餐内抵扣，不是 API 按量降价；官方概览页未写具体截止时刻，以该页为准，别把套餐五折误当成 API 半价。"
     },
     {
       "tag": "闲时折扣",
@@ -1620,6 +1620,45 @@ const PRICE_DATA = {
       "url": "https://marketing.qiniu.com/activity/2026-yearend",
       "desc": "年终活动个人开发者专享 79 元/月（官网 198 元），4950 万积分/月、限购 1 个；DeepSeek/Kimi/MiniMax/GLM 3.9 折起，DeepSeek V4/V4.1 与 GLM-5.3 在 0–8 点、18–24 点闲时系数 0.3。",
       "risk": "仅订阅积分、产品内使用；不能当通用按量 API，积分规则与刷新以订阅页为准；活动 12/31 结束。"
+    },
+    {
+      "tag": "平台限时折扣",
+      "tone": "discount",
+      "big": "5折",
+      "p": "HyperAI",
+      "m": "Agent 内 DeepSeek Flash",
+      "in": "$0.15",
+      "out": "$0.60",
+      "deadline": "2026-12-31",
+      "url": "https://beta.hyper.ai/cn/docs/agent/model-pricing",
+      "desc": "12/24 11:00–12/31 15:00（北京），HyperAI Agent 内 DeepSeek Flash 未命中输入、命中缓存、输出三项均按常规价 50% 计费；Basic 档每日另有 $0.20 免费 Agent 额度、每月累计 $2。",
+      "risk": "仅 HyperAI Agent 平台内调用，GPU 与存储另计；这是平台折扣，不是 DeepSeek 官方直连 API 降价；模型费用优先扣适用赠送额度。"
+    },
+    {
+      "tag": "新客限免",
+      "tone": "free",
+      "big": "限免",
+      "p": "TRAE 中国版",
+      "m": "Kimi-K3.2-Flash",
+      "in": "—",
+      "out": "—",
+      "deadline": "2026-12-26",
+      "url": "https://www.trae.cn/",
+      "desc": "TRAE 中国版已 Day 0 接入 Kimi-K3.2-Flash；官方首页写明新用户限免至 12/25 23:59，社区帖口径为 12/26 00:00，二者等同。升级客户端后可在模型列表选择体验。",
+      "risk": "仅新注册用户、仅 TRAE 客户端内体验，不是独立 API 额度；老用户是否免费、额度与限流规则未明，以客户端实际显示为准。"
+    },
+    {
+      "tag": "订阅加量",
+      "tone": "discount",
+      "big": "取消周限额",
+      "p": "Kimi",
+      "m": "新老套餐额度机制优化",
+      "in": "—",
+      "out": "—",
+      "deadline": "",
+      "url": "https://www.kimi.com/code/docs/kimi-code/membership.html",
+      "desc": "官方会员权益页确认：新老套餐均取消每周额度限制，仅保留每 5 小时滚动频率窗口；Kimi Code 与 Kimi 会员共享月总额度，老套餐可继续使用、不强制迁移。",
+      "risk": "这是订阅端额度规则优化，不是 API 降价；月总额度仍有限，加油包另按实际用量计费；以控制台剩余额度与限流状态为准。"
     }
   ],
   "items": [
