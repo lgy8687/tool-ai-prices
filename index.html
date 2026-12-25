@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "priceUpdatedAt": "2026-12-23",
   "focusItems":   [
     {
@@ -1442,19 +1442,6 @@ const PRICE_DATA = {
     {
       "tag": "订阅加量",
       "tone": "discount",
-      "big": "1次重置",
-      "p": "Anthropic",
-      "m": "Claude 一次性用量重置",
-      "in": "—",
-      "out": "—",
-      "deadline": "2026-12-25",
-      "url": "https://support.claude.com/",
-      "desc": "12/21 10:00 PT 前创建的 Pro/Max/Ultra 个人账号或 Team/席位制 Enterprise 组织，可在 Settings › Usage 手动启用一次额度重置，清空 5 小时 + 每周用量（含 Fable）；最晚 12/24 23:59 PT（北京 12/25 15:59）前用掉，逾期作废。",
-      "risk": "不会自动生效，必须手动点；活动开始时进度条不会自动清零；切到或离开 Team、降级、重新订阅可能丢失；免费档、API、用量积分及 Bedrock/Google Cloud/Foundry 上的 Claude 均不参加。"
-    },
-    {
-      "tag": "订阅加量",
-      "tone": "discount",
       "big": "2倍用量",
       "p": "Anthropic",
       "m": "Claude 假日用量翻倍",
@@ -1815,19 +1802,6 @@ const PRICE_DATA = {
       "url": "https://www.xianrenbing.com/deal/1000005690",
       "desc": "长期免费档：GitHub 账号登录、全球可用、免绑卡，每周赠送 1000 万 DeepSeek V4.1 Flash Token，适合日常轻量脚本与测试。",
       "risk": "第三方网关而非 DeepSeek 官方直连；每周刷新不结转，速率、可用性与数据留存以平台条款为准，别放敏感数据。"
-    },
-    {
-      "tag": "限时免费",
-      "tone": "free",
-      "big": "限时免费",
-      "p": "RouterHub",
-      "m": "DeepSeek V4.1 Flash 1214 Abliterated",
-      "in": "—",
-      "out": "—",
-      "deadline": "2026-12-25",
-      "url": "https://that.promo/routerhub-deepseek-v4-1-flash-abliterated-free",
-      "desc": "用闲置容量公开 Key 免费调用 DeepSeek V4.1 Flash 1214 Abliterated，免注册免绑卡，截至 12/25（今天最后一天）。",
-      "risk": "每 IP 仅 1 个并发请求、无稳定性承诺；Abliterated 是去安全对齐变体、非官方原版，生产与合规场景别用。"
     },
     {
       "tag": "假期权益",
