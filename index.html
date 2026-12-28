@@ -292,7 +292,7 @@
    focusItems[] 优惠卡（方案 D）：模型名超大主角，big=免费/折扣/降价事件横条大字 + desc 说明；tone 配色；deadline 自动倒计时、排序、过期沉底；本期所有优惠都上焦点
    channels[] 渠道比价：按 g 分四组（route 托管端点 / official 官方折扣 / mech 机制型 / warn 反例），每行 m/off/ch/how/price/save/win/tone/src；由脚本渲染成表 */
 const PRICE_DATA = {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "priceUpdatedAt": "2026-12-26",
   "focusItems": [
     {
@@ -1089,19 +1089,6 @@ const PRICE_DATA = {
       "deadline": ""
     },
     {
-      "tag": "新号赠额",
-      "tone": "free",
-      "big": "1亿",
-      "p": "Inception",
-      "m": "Mercury 新账号 1 亿 Token",
-      "in": "—",
-      "out": "—",
-      "deadline": "2026-12-28",
-      "url": "https://docs.inceptionlabs.ai/get-started",
-      "desc": "Inception Labs 给每个新账号 1 亿免费 Token，创建 API Key 即可调用 Mercury 系列（快速推理模型），官方文档标注无需绑卡；官方 wind-down 页写明 Mercury API 与控制台完整可用至 12/28（今天最后一天）。",
-      "risk": "今天 12/28 是最后一天：官方明示 12/28 之后 API 停服且平台上提交过的数据无法取回，当务之急是导出请求日志/账单并迁移集成，别再新开项目；新账号一次性发放、限领 1 次，别当长期预算。"
-    },
-    {
       "tag": "视觉模型限免",
       "tone": "free",
       "big": "限时免费",
@@ -1724,19 +1711,6 @@ const PRICE_DATA = {
       "url": "https://that.promo/cognition-devin-free-with-chatgpt",
       "desc": "Devin Free 计划用户通过 ChatGPT 账号登录，免绑卡可领 $200 Cloud credit（30 天）与 Devin Bots 使用权，由 ChatGPT 套餐驱动。",
       "risk": "30 天从领取日算、过期作废；是 Devin 云端额度而非可导出 API Token；名额与资格以活动页实时显示为准。"
-    },
-    {
-      "tag": "平台福利",
-      "tone": "free",
-      "big": "6000万/7天",
-      "p": "支付宝 AI 福利社",
-      "m": "GLM 7天 6000 万 Token",
-      "in": "—",
-      "out": "—",
-      "deadline": "2026-12-28",
-      "url": "https://www.xianrenbing.com/deal/1000005712",
-      "desc": "支付宝搜索「ai福利社」进小程序，会场聚合蚂蚁 MaaS、智谱、千问 AI、千问办公、Kimi、HappyWan、Tripo、七牛云 8 家权益，12/28 全场关窗（今天最后一天）；其中智谱 7 天体验卡含 2000 体验积分、至多 6000 万 Tokens，蚂蚁 MaaS 0 元领 2000 Credits，七牛云 0.01 元购 800 万积分。",
-      "risk": "今天 12/28 全场关窗，且每张卡有效期自领取日起算（智谱 7 个自然日、蚂蚁 1 个月、七牛 6 个月），领了不用一样过期；仅未订阅过智谱编程套餐者可领体验卡；客户端/会场额度不可直接等同 API Key。"
     },
     {
       "tag": "订阅加量",
